@@ -183,17 +183,16 @@ A mod can [prepare a meme or video just outside the frame](https://modly.tv/tuto
 
 The streamer chooses what each teammate can edit. The free plan includes one overlay and one moderator.
 
+## Fair Spinner Wheel
+
+[Fair Spinner Wheel](https://fairspinnerwheel.com/obs-spinner-wheel/) is a free spinner wheel that runs as an OBS or Streamlabs Browser Source with a see-through background. Type your options, copy the overlay link and spin it live by clicking the wheel or pressing the space bar. For giveaways, its [fair draw](https://fairspinnerwheel.com/fair-draw/) seals the entry list before a public drand randomness round and gives a certificate link that viewers can re-check after the stream. Free, no account.
+
 # Fiver Twitch Store
 
 Anything you need for a few dollars
 
 - https://www.fiverr.com/stores/twitch
 - https://www.fiverr.com/categories/programming-tech/development-for-streamers
-
-
-## Fair Spinner Wheel
-
-[Fair Spinner Wheel](https://fairspinnerwheel.com/obs-spinner-wheel/) is a free spinner wheel that runs as an OBS or Streamlabs Browser Source with a see-through background. Type your options, copy the overlay link and spin it live by clicking the wheel or pressing the space bar. For giveaways, its [fair draw](https://fairspinnerwheel.com/fair-draw/) seals the entry list before a public drand randomness round and gives a certificate link that viewers can re-check after the stream. Free, no account.
 
 
 # Desktop Apps

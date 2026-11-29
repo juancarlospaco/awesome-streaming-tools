@@ -865,6 +865,11 @@ Finding where chat reacted is free, with no sign-up. The free plan has a few exp
 [YapCam Teleprompter](https://yapcam.cc/teleprompter) is a free browser teleprompter that follows your voice: it scrolls your script as you read it aloud, waits when you pause and catches up when you skip a line, using the browser's own speech recognition (Chrome, Edge or Safari). It can also scroll at a fixed speed in any browser, mirror the text for teleprompter glass and fill the screen.
 Free, with no sign-up and no ads (the end screen links to our iPhone app); the script stays in your browser. The voice-following engine is open source ([voice-follow](https://github.com/founden-bot/voice-follow), MIT). (Disclosure: we make this tool and the YapCam iPhone app.)
 
+## TwirlPick
+
+[TwirlPick](https://twirlpick.com/) is a free spin wheel and set of random pickers that run in the browser. Press Embed under a wheel to get its address, add it as an OBS Browser Source, and put `?bg=none` before the `#` for a transparent background.
+For giveaways, the giveaway and comment pickers draw from a future round of the public drand randomness beacon, so viewers can recheck the winner from a proof link. It does not read chat; you paste the entries or spin it yourself. No account and no watermark. (Disclosure: I publish this tool.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

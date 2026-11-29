@@ -41,6 +41,7 @@ Visually attractive eye candy and useful tools that you can show off on your str
 
 # Overlays
 
+- [RemoveBackgroundFromVideo](https://removebackgroundfromvideo.org/change-video-background): Free online AI video background remover and replacer with alpha transparency, no green screen required.
 ![](streamelements.png)
 
 [Streamelements](https://streamelements.com) is a Free service that provides Overlays,

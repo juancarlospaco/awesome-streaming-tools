@@ -889,6 +889,11 @@ For giveaways, the giveaway and comment pickers draw from a future round of the 
 [CommuDeck](https://commudeck.com) is a web app where a streamer builds a trading card game for their community. Cards are made by hand or imported from Twitch emotes, chat members, clips and highlights, from the images, videos and sounds of a Discord server, or from Wikipedia, Deezer or YouTube, and packs drop with Channel Points, subs, gifted subs, Bits, Hype Trains and raids. Each opening plays on stream through one OBS Browser Source; on the game's site, viewers keep an album, trade duplicates, climb the channel's leaderboard and duel each other (duels are in beta). Twitch comes first, and Kick, YouTube and Discord events can open packs too. Available in 13 languages, including English, French and Spanish.
 Viewers play for free and nothing in the game is sold to them. The Free plan holds up to 200 cards and shows a small "with CommuDeck" credit on the overlay; the Booster plan (€3.99/month) removes the card limit, and a one-time €50 Founder spot gives one year of the full plan without the credit. (Disclosure: I work on CommuDeck.)
 
+## Audio Visualizer Online
+
+[Audio Visualizer Online](https://audiovisualizeronline.com/) is a free, 100% client-side browser audio visualizer powered by Web Audio API and WebCodecs. It includes a [Live Audio Visualizer](https://audiovisualizeronline.com/live-audio-visualizer) for real-time microphone/audio-reactive visuals as well as 14 additional modes (spectrum bars, radial rings, circular waveform, Spotify Canvas loops, lyric videos, and sound wave art) with local MP4, WebM, PNG, and SVG export.
+All audio decoding and video rendering run locally in the browser with zero server uploads, no sign-up, and no watermarks. (Disclosure: I am the creator of Audio Visualizer Online.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

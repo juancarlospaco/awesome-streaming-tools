@@ -751,6 +751,10 @@ The service is NOT Free, you must pay, prices may vary.
 [StreamTranslate](https://streamtranslate.live) -
 Real-time translated subtitles for Twitch, YouTube, Kick, and TikTok streams in 49 languages through an OBS browser source.
 
+## DubMochi
+[DubMochi](https://dubmochi.com/) is a browser-based live captioning and translation overlay for OBS Studio. It turns your microphone into real-time original and translated captions inside an OBS Browser Source, with no local plugin to install.
+It supports 16 languages, multilingual speech recognition (for example Japanese and English on the same stream), bilingual layouts, transparent themes, and a custom glossary of up to 50 terms. There is a 30-minute free live trial with no credit card, plus an unlimited free Demo mode for layout testing; paid packs and monthly plans are available after that.
+
 ## NoSub
 
 [NoSub](https://nosubapp.com) is a free web player for Twitch and Kick VODs, including sub-only replays the platforms still serve, with the original chat replayed in sync and searchable.

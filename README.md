@@ -429,6 +429,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 [Twire](https://f-droid.org/en/packages/com.perflyst.twire) is an open source Android Twitch Client app for Mobile,
 is a lot more lightweigth than the official app and the features are almost the same, copy&paste works, emoji and unicode works too.
 
+## LOLS IRL
+
+[LOLS IRL](https://irl.lols.gg) is a free Android app for IRL streaming to Twitch, Kick or any SRT or RTMP server. It can bond Wi-Fi and cellular into one stream with srtla, so the stream keeps going if one network drops, through free relays or your own BELABOX compatible receiver. It also has scenes and chat overlays, front and rear cameras at once, and several destinations with a local recording while live. No account with us, no watermark, no paid tier. On [Google Play](https://play.google.com/store/apps/details?id=gg.lols.irl).
+
 
 # Web Based Tools
 

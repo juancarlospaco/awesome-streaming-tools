@@ -133,6 +133,11 @@ The clip overlay and the wheel work for any Twitch channel. The timer, chat over
 
 [Crypto Jar](https://github.com/kraiwen23/crypto-jar) is a free, open-source (MIT) crypto donation page and OBS goal widget with no account and no custody. Enter a title, a goal and your USDT (TRC20 / TON), TON or Bitcoin addresses to get a shareable jar page (progress bar, QR codes, latest donations) and a Browser Source goal bar (600×160) that shows an alert on each new donation. Totals are read from public block explorers, all jar data lives in the URL, and donations go wallet-to-wallet with no platform fee. [Web app](https://kripto-banka.pages.dev/en/) in English, Ukrainian and Russian.
 
+## Oxygen Donuts
+
+[Oxygen Donuts](https://oxygendonuts.com/en) is a hosted donation page with a full set of OBS Browser Sources for Twitch, Kick and YouTube streamers: alerts, text-to-speech, meme donations and a donation goal, plus a `!donate` chat bot for Twitch and Kick, with nothing to host yourself. Viewers pay in crypto: USDT, USDC, BNB or ETH on BNB Chain and Base, USDT on TRON, or USDT and TON through @CryptoBot in Telegram. They need no wallet of their own and can pay by QR from an exchange app; there is no card payment. On BNB Chain and Base the money goes to the streamer's own wallet in the same transaction through a public smart contract.
+The overlays carry no ads and no watermark. Sign-up is free; each donation pays a 2% fee (5% on TRON and @CryptoBot), and an optional Oxygen Plus pass (4.99 USD for 30 days, no auto-renewal) adds 62 alert themes. Closed source, in English, Ukrainian and Russian.
+
 ## CrossChat
 
 [CrossChat](https://github.com/RandyNorthrup/crosschat-obs) is a free, open source (MIT) companion for OBS Studio when you stream to several platforms at once. It reads Twitch, YouTube, Kick, X, TikTok, Facebook, Instagram and Rumble chat into one window, lets you answer everyone with one message (or one person on their own platform), and moderates Twitch, YouTube, Kick and Rumble (and deletes Facebook comments).

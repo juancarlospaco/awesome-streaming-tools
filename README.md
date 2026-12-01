@@ -529,6 +529,11 @@ No signup, no account, nothing to install — it runs entirely in the browser, a
 
 [Emote Studio](https://twitchemotemaker.app/free-twitch-emotes) offers 42 free original Twitch emotes (30 static PNGs and 12 animated GIFs) with a live 28 px light/dark chat preview and one-click ZIP downloads pre-sized to 28, 56, and 112 px — no sign-up required. It also includes a free browser-based [Twitch Emote Resizer](https://twitchemotemaker.app/twitch-emote-resizer) and size checker; optional paid credit packs unlock AI-generated custom emotes. (Disclosure: I built this tool.)
 
+## ImageBranch Emote & Badge Resizers
+
+[ImageBranch emote and badge size chart](https://imagebranch.com/tools/emote-sizes?utm_source=github&utm_medium=awesome-list) lists the upload sizes and file limits for Twitch, Kick, YouTube memberships, Discord, 7TV, BTTV and FFZ in one table, each linked to a free resizer that runs in your browser.
+Drop a whole set of PNGs and get every size in one ZIP, with a dark and light chat preview at the real size (28 px emotes, 18 px badges) and any file over the platform's limit flagged. It also covers Twitch sub and Bits badges, Kick emotes and YouTube membership emoji and loyalty badges. Nothing is uploaded, no sign-up, no watermark. (Disclosure: I built this tool.)
+
 ## ReStream
 
 [ReStream](https://restream.io) re-streams your stream into several platforms for free,

@@ -903,6 +903,10 @@ Viewers play for free and nothing in the game is sold to them. The Free plan hol
 [Audio Visualizer Online](https://audiovisualizeronline.com/) is a free, 100% client-side browser audio visualizer powered by Web Audio API and WebCodecs. It includes a [Live Audio Visualizer](https://audiovisualizeronline.com/live-audio-visualizer) for real-time microphone/audio-reactive visuals as well as 14 additional modes (spectrum bars, radial rings, circular waveform, Spotify Canvas loops, lyric videos, and sound wave art) with local MP4, WebM, PNG, and SVG export.
 All audio decoding and video rendering run locally in the browser with zero server uploads, no sign-up, and no watermarks. (Disclosure: I am the creator of Audio Visualizer Online.)
 
+## SPclips
+
+[SPclips](https://spclips.com) is a web app that turns Twitch and Kick clips into 9:16 vertical videos for TikTok, YouTube Shorts and Instagram Reels. Paste a clip link and it finds the webcam, reframes the gameplay and lets you pick one of seven layouts, add word-by-word captions, a hook and the real Twitch chat replayed on the video. The MP4 is rendered in your browser, with nothing to install and no render queue. Free plan with unlimited 720p exports and a small badge; paid plans from €4.99/month remove it and export in 1080p.
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

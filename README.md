@@ -193,6 +193,10 @@ The streamer chooses what each teammate can edit. The free plan includes one ove
 
 [Fair Spinner Wheel](https://fairspinnerwheel.com/obs-spinner-wheel/) is a free spinner wheel that runs as an OBS or Streamlabs Browser Source with a see-through background. Type your options, copy the overlay link and spin it live by clicking the wheel or pressing the space bar. For giveaways, its [fair draw](https://fairspinnerwheel.com/fair-draw/) seals the entry list before a public drand randomness round and gives a certificate link that viewers can re-check after the stream. Free, no account.
 
+## Nexus Control Center
+
+[Nexus Control Center](https://monsonfab.com/nexus/) is a free, MIT-licensed simulated sci-fi control-center dashboard in a single HTML file: animated resource charts, eight agent cards, a node grid, an event log and a terminal that reacts to typed commands (status, run diagnostics, boost load, scale up). All data is random and simulated, and it makes no network requests. Use it as an OBS Browser source (Local file or URL) and right-click Interact to type live. Source and Mac app: [GitHub](https://github.com/monsonfab/nexus-control-center).
+
 # Fiver Twitch Store
 
 Anything you need for a few dollars

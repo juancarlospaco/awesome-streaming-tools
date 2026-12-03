@@ -907,6 +907,11 @@ All audio decoding and video rendering run locally in the browser with zero serv
 
 [SPclips](https://spclips.com) is a web app that turns Twitch and Kick clips into 9:16 vertical videos for TikTok, YouTube Shorts and Instagram Reels. Paste a clip link and it finds the webcam, reframes the gameplay and lets you pick one of seven layouts, add word-by-word captions, a hook and the real Twitch chat replayed on the video. The MP4 is rendered in your browser, with nothing to install and no render queue. Free plan with unlimited 720p exports and a small badge; paid plans from €4.99/month remove it and export in 1080p.
 
+## Fake Stream Chat Overlay
+
+[Fake Stream Chat Overlay](https://github.com/RainverseLLC/fake-stream-chat-overlay) is a free, MIT-licensed HTML/CSS template for a scrolling fake live chat in a Twitch, YouTube Live (with Super Chat cards) or TikTok LIVE look. Edit the messages in one HTML file, then add it to OBS as a local Browser Source, or screen-record it on a green or blue background and key it out in CapCut, Premiere or DaVinci Resolve. URL options set the look, background, speed, scale and looping. No build step, no dependencies, no account and no watermark; there is a [live demo](https://rainversellc.github.io/fake-stream-chat-overlay/?style=twitch&bg=dark). Handy for stream intros, skits, tutorials and previewing a layout before going live.
+The same team makes [FakeComment](https://fakecomment.net/fake-live-chat), a hosted editor for fake Twitch, YouTube Live, Kick, TikTok LIVE and Instagram Live chats and stream donation alerts: PNG exports are free with no watermark, free videos run up to 15 seconds with a small corner mark, and Pro (from $6.99/month) removes it. (Disclosure: I work on both.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

@@ -207,6 +207,10 @@ Anything you need for a few dollars
 
 # Desktop Apps
 
+## CamSwitch
+
+[CamSwitch](https://camswitch.app/) is a Mac app for multicamera live production and recording. Build scenes with cameras, screen sharing, graphics and media, switch angles live, and stream to RTMP or RTMPS destinations. It can save separate camera recordings and publish a virtual camera to compatible apps. Apple silicon, macOS 26 or later. Paid, closed source, with a seven-day trial.
+
 ## Corneta
 
 [Corneta](https://www.corneta.live) is a free, [open-source](https://github.com/pitroldev/corneta) (MIT) Windows app that sends one OBS feed to Twitch, YouTube, Kick and custom RTMP destinations from your own PC. It combines streamer chat, optional local recording and stream reports with chat replay. Straight up mode passes video through without re-encoding; each destination uses your upload bandwidth. Built by Petro Cardoso (pitroldev) with AI assistance.

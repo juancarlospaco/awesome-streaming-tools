@@ -437,6 +437,10 @@ is a lot more lightweigth than the official app and the features are almost the 
 
 [LOLS IRL](https://irl.lols.gg) is a free Android app for IRL streaming to Twitch, Kick or any SRT or RTMP server. It can bond Wi-Fi and cellular into one stream with srtla, so the stream keeps going if one network drops, through free relays or your own BELABOX compatible receiver. It also has scenes and chat overlays, front and rear cameras at once, and several destinations with a local recording while live. No account with us, no watermark, no paid tier. On [Google Play](https://play.google.com/store/apps/details?id=gg.lols.irl).
 
+## Ultimate Streamer
+
+[Ultimate Streamer](https://ultimate-streamer.com/) is an iPhone app for producing sports broadcasts. Record games locally or stream to YouTube or a custom RTMP destination with sport-specific scoreboards and game clocks. Replay key plays live, queue clips into playlists, add custom transitions and replay bumpers. Show team logos and play sponsor videos during the broadcast. A second volunteer can update the score and clock remotely from another device while the camera operator follows the action.
+
 
 # Web Based Tools
 

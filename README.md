@@ -863,7 +863,7 @@ GIFKit also has a [GIF resizer](https://gifkit.app/tools/gif-resizer/) with Disc
 ## ClipX
 
 [ClipX](https://clipx.io/tools/twitch-clip-maker) turns a Twitch, Kick or YouTube VOD into vertical clips for TikTok, YouTube Shorts and Reels. Paste the VOD link, and it ranks the best moments, puts your facecam over the gameplay and adds captions you can edit.
-Free plan to try it: process, edit and preview clips. Exports need Pro ($20/mo) and have no watermark.
+Free plan to try it: process, edit and preview clips, and the first export is free. More exports need Pro ($19.99/mo) and have no watermark. For full stream replays there is a [stream highlights generator](https://clipx.io/tools/stream-highlights-generator).
 
 ## GetYouTubeTranscript
 

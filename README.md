@@ -104,6 +104,10 @@ The docks give you one chat for every platform (reply or send to several channel
 
 [Fut Overlay](https://futoverlay.com) is a browser-source football overlay for OBS Studio with live scoreboards, lineups, stats and match events. Pick a theme, paste one URL into OBS, and the screen updates in real time during the match, with no manual edits. Works for live streams and recordings on Twitch, YouTube and Kick, with themes in Portuguese, English and Spanish. A free trial is available to test it before subscribing.
 
+## Basketball Score Review Rehearsal
+
+[Basketball Score Review Rehearsal](https://github.com/JacobiusMakes/parlayapi-obs-overlay/blob/main/SCORE-REVIEW.md) is an offline OBS browser source for practicing an on-air scoring correction. Click through a fictional fourth-quarter basket, hold the score during review, then change the original two-point call to a three. The transparent graphic fits landscape and portrait scenes. A printable cue sheet lets a second operator call each change. [Try the five cues in your browser](https://jacobiusmakes.github.io/parlayapi-notebooks/broadcast-rehearsal/#call-a-shot-under-review).
+
 ## Layrs
 
 [Layrs](https://layrs.tv) is a free hosted overlay editor for Twitch and Kick that streamers build together with their mods, live in the browser.

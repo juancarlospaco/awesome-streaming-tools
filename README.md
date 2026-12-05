@@ -928,6 +928,11 @@ All audio decoding and video rendering run locally in the browser with zero serv
 [Fake Stream Chat Overlay](https://github.com/RainverseLLC/fake-stream-chat-overlay) is a free, MIT-licensed HTML/CSS template for a scrolling fake live chat in a Twitch, YouTube Live (with Super Chat cards) or TikTok LIVE look. Edit the messages in one HTML file, then add it to OBS as a local Browser Source, or screen-record it on a green or blue background and key it out in CapCut, Premiere or DaVinci Resolve. URL options set the look, background, speed, scale and looping. No build step, no dependencies, no account and no watermark; there is a [live demo](https://rainversellc.github.io/fake-stream-chat-overlay/?style=twitch&bg=dark). Handy for stream intros, skits, tutorials and previewing a layout before going live.
 The same team makes [FakeComment](https://fakecomment.net/fake-live-chat), a hosted editor for fake Twitch, YouTube Live, Kick, TikTok LIVE and Instagram Live chats and stream donation alerts: PNG exports are free with no watermark, free videos run up to 15 seconds with a small corner mark, and Pro (from $6.99/month) removes it. (Disclosure: I work on both.)
 
+## EmoteMaker
+
+[EmoteMaker](https://emotemaker.app/) is a free browser-based emote resizer and compressor for Twitch (112/56/28 px PNG & animated GIF, plus 72/36/18 px sub badges under 25 KB), Discord (128 px emoji under 256 KB & 320×320 APNG stickers under 512 KB), and 7TV/BTTV.
+All resizing and frame-by-frame GIF re-encoding run locally in your browser with byte-limit meters and 28 px dark/light chat previews—no account or file upload required. It also includes an optional credit-based [AI Emote Maker](https://emotemaker.app/generate/) (10 free credits on sign-in, then one-time packs from $4.99, no subscription).
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

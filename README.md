@@ -42,6 +42,7 @@ Visually attractive eye candy and useful tools that you can show off on your str
 # Overlays
 
 - [RemoveBackgroundFromVideo](https://removebackgroundfromvideo.org/change-video-background): Free online AI video background remover and replacer with alpha transparency, no green screen required.
+- [Lower Thirds Skills](https://github.com/iart-ai/lower-thirds-skills): Free, open-source (MIT) agent skill that has your AI coding agent design animated lower thirds and name cards from one sentence, exported with a real transparent background as WebM (VP9 alpha) for an OBS Media Source, or kept as an HTML Browser Source so you can change names without re-rendering.
 ![](streamelements.png)
 
 [Streamelements](https://streamelements.com) is a Free service that provides Overlays,

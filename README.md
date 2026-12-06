@@ -31,6 +31,7 @@ Visually attractive eye candy and useful tools that you can show off on your str
 - Loudness Balance Monitor https://github.com/AllegroMoltoV/obs-loudness-balance-monitor — Open-source (GPL-2.0) OBS Studio dock that rates voice-to-BGM loudness balance, mix level, and clipping risk as green, yellow, or red, and can record the final mix for playback. Windows release; macOS and Linux build from source.
 - AI Assistant for OBS Studio https://github.com/AllegroMoltoV/ai-assistant-for-obs — Open-source (GPL-2.0) OBS Studio dock where an AI assistant reads OBS state, scenes, and logs to troubleshoot stream problems, and applies OBS setting changes only after you approve them. Uses your own OpenAI API key. Windows only.
 - StreamoScope https://github.com/tjnk24/streamoscope — Open-source (MIT) OBS Studio dock that shows live stats for every running stream output side by side, whether OBS itself, obs-multi-rtmp or another plugin started it: bitrate with a two-minute graph, dropped frames, network congestion, uptime and status, plus FPS, encoder and render lag and, on Windows, GPU load. Windows installer with background updates signed with minisign.
+- PPTBridge SK https://github.com/srdjankotarlic/pptbridge-sk-obs — OBS Studio plugin that adds two sources for presentations: a clean Slide source for program or projector, and a Presenter source with the current and next slide, timer and notes for a confidence monitor. PDFs render without PowerPoint; live .pptx with animations and video works with desktop PowerPoint. Control it from OBS hotkeys, a clicker, Bitfocus Companion or OSC. OBS 30+, Windows x64 and Apple Silicon Mac. Source is public; official installers cost $2 once.
 
 **Plugin Install:**
 
@@ -428,6 +429,16 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 [Mic Control](https://miccontrol.app/en/dji-mic-3-obs/?ref=awesome-streaming-tools) is a free, [open source](https://github.com/qubik89/DJIMic3) (The Unlicense) desktop app that controls DJI Mic 3 and Mic Mini wireless mic receivers over USB, so you can watch each mic's level, mute it, start its internal recording and change gain, noise cancelling and other settings from the same computer that runs OBS, without a phone or the DJI Mimo app. The audio keeps going through the receiver's normal USB audio interface; the app only changes settings and has no network access. Tested on macOS (Apple silicon) with a DJI Mic 3; Windows and Linux builds are previews not yet tested with a receiver. Unofficial, not affiliated with DJI.
 
 [![](https://raw.githubusercontent.com/qubik89/DJIMic3/main/docs/screenshots/main-dark.png)](https://miccontrol.app/en/dji-mic-3-obs/?ref=awesome-streaming-tools)
+
+
+## Kyron Studio
+
+[Kyron Studio](https://srdjankotarlic.github.io/protimer/kyron-studio/) is a desktop app that turns text into scrolling news tickers and transparent lower thirds, rendered as looping video files. Pick one of 15 editable designs, add logos or artwork, and export WebM VP9 or MOV (PNG or ProRes 4444) with alpha, or MP4, from 720p to 4K at up to 60 fps. Use the file as a looping Media Source in OBS. Works offline, Windows 10/11 and Apple Silicon Mac. Application code is [open source](https://github.com/srdjankotarlic/kyron-studio) (MIT); official installers cost $4 once.
+
+
+## ProTimer
+
+[ProTimer](https://srdjankotarlic.github.io/protimer/) is a stage timer for live events and streams. Run up to three independent countdown, stopwatch or clock timers and send each to its own screen: a confidence monitor, the venue screen or an OBS source. Add or remove minutes while a timer is running, run a rundown with auto-advance, key it over video with a luma or chroma background, and control it from a Stream Deck XL with the included plugin. Windows 10/11 and Apple Silicon Mac. [Open source](https://github.com/srdjankotarlic/protimer) (MIT); official installers cost $1 once.
 
 
 # Mobile Apps

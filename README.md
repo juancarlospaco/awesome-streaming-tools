@@ -217,15 +217,21 @@ Anything you need for a few dollars
 
 [NerdyTeK Music](https://github.com/NerdyTeK/NerdyTeK-Music) is a free Windows app for streamers who play music on stream. A small now-playing bar sits on top of your game, so when chat asks "what song is this?" you can see it right away, and you can skip a song or turn the music down without alt-tabbing out of the game. It works with Apple Music, Spotify and other players that show up in Windows' media controls, plus VLC, and it has a full-screen visualizer that moves with the music. Windows 10/11, no installer, no account; the only internet call is an optional album-cover lookup that can be switched off. Made with AI help.
 
+[![](https://raw.githubusercontent.com/NerdyTeK/NerdyTeK-Music/main/docs/img/bars.png)](https://github.com/NerdyTeK/NerdyTeK-Music)
+
 
 ## NerdyTeK GoXLR
 
 [NerdyTeK GoXLR](https://github.com/NerdyTeK/NerdyTeK-GoXLR) is a free control panel (beta) for streamers with a TC-Helicon GoXLR or GoXLR Mini. Your four faders and your mic mute sit in a small bar on top of your game, so you can fix your stream mix (game too loud, music too quiet, mute your mic) mid-match without leaving the game. The full window has the mixer, routing, mic, effects, lights, sampler and scenes. It is built on the open-source [GoXLR Utility](https://github.com/GoXLR-on-Linux/goxlr-utility) and opens in Preview, so it changes nothing on the device until you switch Live on. Unofficial, not affiliated with TC-Helicon. Made with AI help.
 
+[![](https://raw.githubusercontent.com/NerdyTeK/NerdyTeK-GoXLR/main/docs/img/mixer.png)](https://github.com/NerdyTeK/NerdyTeK-GoXLR)
+
 
 ## NerdyTeK Audio
 
 [NerdyTeK Audio](https://github.com/NerdyTeK/NerdyTeK-Audio) is a free volume mixer (beta) for streamers without a GoXLR, and it works with any sound hardware. Your main volume, your mic and each app's volume (game, music, Discord, browser) sit in a small bar on top of your game, so you can balance what you and your viewers hear without opening Windows settings mid-stream. It saves every volume when it starts and has one button to put them all back. Pairs with NerdyTeK Music: the bars snap together and move as one. Made with AI help.
+
+[![](https://raw.githubusercontent.com/NerdyTeK/NerdyTeK-Audio/main/docs/img/mixer.png)](https://github.com/NerdyTeK/NerdyTeK-Audio)
 
 
 ## CamSwitch

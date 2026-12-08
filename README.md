@@ -442,6 +442,21 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 [ProTimer](https://srdjankotarlic.github.io/protimer/) is a stage timer for live events and streams. Run up to three independent countdown, stopwatch or clock timers and send each to its own screen: a confidence monitor, the venue screen or an OBS source. Add or remove minutes while a timer is running, run a rundown with auto-advance, key it over video with a luma or chroma background, and control it from a Stream Deck XL with the included plugin. Windows 10/11 and Apple Silicon Mac. [Open source](https://github.com/srdjankotarlic/protimer) (MIT); official installers cost $1 once.
 
 
+## NerdyTeK Music
+
+[NerdyTeK Music](https://github.com/NerdyTeK/NerdyTeK-Music) is a free Windows app that puts a small now-playing bar on top of your game: song, artist, cover, play/skip and the music player's own volume, without alt-tabbing. It works with Apple Music, Spotify and other players that show up in Windows' media controls, plus VLC, and has a full-screen mode with visuals that move with the music. Windows 10/11, no installer and no account; the only internet call is an optional cover lookup that can be switched off. Made with AI help.
+
+
+## NerdyTeK GoXLR
+
+[NerdyTeK GoXLR](https://github.com/NerdyTeK/NerdyTeK-GoXLR) is a free control panel (beta) for the TC-Helicon GoXLR and GoXLR Mini on Windows, built on the open-source [GoXLR Utility](https://github.com/GoXLR-on-Linux/goxlr-utility). A small bar over your game shows your four faders and mic mute; the full window has the mixer, routing, mic, effects, lights, sampler and scenes. It opens in Preview and changes nothing on the device until you switch Live on. Unofficial, not affiliated with TC-Helicon. Made with AI help.
+
+
+## NerdyTeK Audio
+
+[NerdyTeK Audio](https://github.com/NerdyTeK/NerdyTeK-Audio) is a free volume mixer (beta) for Windows that works with any sound hardware: main volume, mic and each app's volume in a small bar over your game, so music or Discord can be turned down mid-stream without opening Windows settings. It saves every volume when it starts and has a button to put them all back. Made with AI help.
+
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

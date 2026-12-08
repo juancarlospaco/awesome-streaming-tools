@@ -442,6 +442,9 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 [ProTimer](https://srdjankotarlic.github.io/protimer/) is a stage timer for live events and streams. Run up to three independent countdown, stopwatch or clock timers and send each to its own screen: a confidence monitor, the venue screen or an OBS source. Add or remove minutes while a timer is running, run a rundown with auto-advance, key it over video with a luma or chroma background, and control it from a Stream Deck XL with the included plugin. Windows 10/11 and Apple Silicon Mac. [Open source](https://github.com/srdjankotarlic/protimer) (MIT); official installers cost $1 once.
 
 
+## Fader
+
+[Fader](https://fader.pantafive.dev) is a free, [open source](https://github.com/pantafive/fader) (MIT) menu bar audio mixer for macOS on Apple silicon. Each app gets its own volume and output device, so game or music audio can go to headphones while the rest stays on speakers. It can also mute single apps, switch the microphone and play to several outputs at once, and it needs no virtual audio driver.
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

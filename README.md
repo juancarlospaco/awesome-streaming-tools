@@ -470,6 +470,11 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 ## Fader
 
 [Fader](https://fader.pantafive.dev) is a free, [open source](https://github.com/pantafive/fader) (MIT) menu bar audio mixer for macOS on Apple silicon. Each app gets its own volume and output device, so game or music audio can go to headphones while the rest stays on speakers. It can also mute single apps, switch the microphone and play to several outputs at once, and it needs no virtual audio driver.
+
+## Cinema LUT CLI
+
+[Cinema LUT CLI](https://github.com/pjrpjr/cinema-lut-cli) is a free, open-source (MIT), zero-dependency Python and Node.js CLI that generates standard `17x17x17` and `33x33x33` `.CUBE` 3D LUT files for OBS Studio's built-in Apply LUT webcam filter (as well as DaVinci Resolve, Premiere Pro, CapCut, and Final Cut Pro). Run it directly with `uvx` or `npx` to export 6 built-in camera color-grading presets (`tokyo-neon`, `portra-400`, `golden-silk`, `teal-orange`, `velvet-noir`, `seoul-glass`) with adjustable blend intensity — no FFmpeg, GPU, ads, or watermarks.
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

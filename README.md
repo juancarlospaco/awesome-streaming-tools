@@ -893,7 +893,7 @@ Visitors can try it without signing up; new accounts get 30 one-time free credit
 
 ## Plugin Soko-kun
 
-[Plugin Soko-kun](https://soko-kun.allegromoltov.jp/about?lang=en) is a free, unofficial catalog of third-party OBS Studio plugins in 7 languages. Each listed release file is checked against MalwareBazaar, and downloads go directly to GitHub Releases. AI agents such as Claude Code and Codex can search plugins over MCP, and authors can submit their own GitHub repositories. Not affiliated with the OBS Project.
+[Plugin Soko-kun](https://soko-kun.a11v.dev/about?lang=en) is a free, unofficial catalog of third-party OBS Studio plugins in 7 languages. Each listed release file is checked against MalwareBazaar, and downloads go directly to GitHub Releases. AI agents such as Claude Code and Codex can search plugins over MCP, and authors can submit their own GitHub repositories. Not affiliated with the OBS Project.
 
 ## GIFKit Discord GIF Checker
 

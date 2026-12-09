@@ -475,6 +475,13 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [Cinema LUT CLI](https://github.com/pjrpjr/cinema-lut-cli) is a free, open-source (MIT), zero-dependency Python and Node.js CLI that generates standard `17x17x17` and `33x33x33` `.CUBE` 3D LUT files for OBS Studio's built-in Apply LUT webcam filter (as well as DaVinci Resolve, Premiere Pro, CapCut, and Final Cut Pro). Run it directly with `uvx` or `npx` to export 6 built-in camera color-grading presets (`tokyo-neon`, `portra-400`, `golden-silk`, `teal-orange`, `velvet-noir`, `seoul-glass`) with adjustable blend intensity — no FFmpeg, GPU, ads, or watermarks.
 
+
+## StageDeck
+
+[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is a free, [open source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. Load every deck of the show into a 32-slot grid, give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO. Clean fullscreen slides go to the projector or capture card, and nothing reaches the audience by accident. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
+
+[![](https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/stagedeck-hero.png)](https://srdjankotarlic.github.io/stagedeck/)
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

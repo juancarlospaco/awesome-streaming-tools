@@ -475,6 +475,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [Cinema LUT CLI](https://github.com/pjrpjr/cinema-lut-cli) is a free, open-source (MIT), zero-dependency Python and Node.js CLI that generates standard `17x17x17` and `33x33x33` `.CUBE` 3D LUT files for OBS Studio's built-in Apply LUT webcam filter (as well as DaVinci Resolve, Premiere Pro, CapCut, and Final Cut Pro). Run it directly with `uvx` or `npx` to export 6 built-in camera color-grading presets (`tokyo-neon`, `portra-400`, `golden-silk`, `teal-orange`, `velvet-noir`, `seoul-glass`) with adjustable blend intensity — no FFmpeg, GPU, ads, or watermarks.
 
+## Sekans
+
+[Sekans](https://sekansmedia.com) is a Windows video editor for turning long stream recordings into finished videos. Drop in a 2-4 hour VOD and it cuts the dead air and silent parts automatically, generates captions, suggests a title, description and chapters, and keeps every cut editable on a normal multi-track timeline. A gaming preset protects quiet but active moments, and it can pick up OBS recordings as soon as you stop recording. The free version exports without a watermark; some extra tools are paid.
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

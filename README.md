@@ -517,6 +517,10 @@ is a lot more lightweigth than the official app and the features are almost the 
 
 [Streamable](https://streamable.run/?utm_source=github&utm_medium=awesome-list&utm_campaign=juancarlospaco-awesome-streaming-tools) is cloud-hosted OBS that you control from a browser. Send your phone or backpack feed to it, switch scenes remotely, and keep the stream up through signal drops with stream drop protection. It streams to Twitch, Kick and other RTMP destinations. Paid plans from $39/mo.
 
+## Olicast
+
+[Olicast](https://olicast.tv) runs a 24/7 TV-style channel from the browser: uploaded videos play to a schedule with a playlist for the gaps, a live show from OBS cuts in and hands back to the schedule when it ends, and on-screen graphics include a clock, a ticker and a sports scoreboard. It streams to YouTube, Twitch, Facebook or any RTMP destination and to its own web player at the same time. Paid plans from $49/mo, with a 7-day free trial.
+
 ## ByteMate
 
 [ByteMate](https://bytemate.me) is a free all-in-one Twitch chat bot with a web dashboard: commands, timers, chat alerts, giveaways, polls, watchtime and moderation filters, with permissions set per moderator.

@@ -475,6 +475,12 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [Cinema LUT CLI](https://github.com/pjrpjr/cinema-lut-cli) is a free, open-source (MIT), zero-dependency Python and Node.js CLI that generates standard `17x17x17` and `33x33x33` `.CUBE` 3D LUT files for OBS Studio's built-in Apply LUT webcam filter (as well as DaVinci Resolve, Premiere Pro, CapCut, and Final Cut Pro). Run it directly with `uvx` or `npx` to export 6 built-in camera color-grading presets (`tokyo-neon`, `portra-400`, `golden-silk`, `teal-orange`, `velvet-noir`, `seoul-glass`) with adjustable blend intensity — no FFmpeg, GPU, ads, or watermarks.
 
+## StageDeck
+
+[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is a free, [open source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. Load every deck of the show into a 32-slot grid, give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO. Clean fullscreen slides go to the projector or capture card, and nothing reaches the audience by accident. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
+
+[![](https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/stagedeck-hero.png)](https://srdjankotarlic.github.io/stagedeck/)
+
 ## Sekans
 
 [Sekans](https://sekansmedia.com) is a Windows video editor for turning long stream recordings into finished videos. Drop in a 2-4 hour VOD and it cuts the dead air and silent parts automatically, generates captions, suggests a title, description and chapters, and keeps every cut editable on a normal multi-track timeline. A gaming preset protects quiet but active moments, and it can pick up OBS recordings as soon as you stop recording. The free version exports without a watermark; some extra tools are paid.
@@ -922,7 +928,7 @@ Visitors can fetch a few transcripts a day without signing up; new accounts get 
 ## EasyClippers
 
 [EasyClippers](https://easyclippers.com) clips a Twitch, Kick or YouTube stream while it is still live: it records from the channel link in the cloud, so nothing extra runs on your PC, and turns the moments worth posting into captioned vertical shorts for TikTok, YouTube Shorts and Reels, during the stream (a moment you clip is ready in a couple of minutes), with your facecam over the gameplay. It can post them for you, and it also takes past Twitch and Kick broadcasts.
-Free to try: 30 free minutes of shorts with no card and no watermark, or a free 2-hour trial with a card; plans from $9.99/mo. Its free [Twitch clip maker](https://easyclippers.com/tools/twitch-clip-maker) and [Kick clip maker](https://easyclippers.com/tools/kick-clip-maker) turn a clip link into a vertical clip with captions.
+Free to try: 30 free minutes of shorts with no card and no watermark, or a free 1-hour trial with a card; plans from $9.99/mo. Its free [Twitch clip maker](https://easyclippers.com/tools/twitch-clip-maker) and [Kick clip maker](https://easyclippers.com/tools/kick-clip-maker) turn a clip link into a vertical clip with captions.
 
 ## cv.cm Tier List Maker
 

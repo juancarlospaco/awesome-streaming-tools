@@ -325,6 +325,10 @@ emojis and unicode works, copy&paste works, is very lightweight being coded on C
 [![](https://user-images.githubusercontent.com/5585454/27840063-b6429fce-60fe-11e7-9e96-54d6d0657953.png)](https://alamminsalo.github.io/orion)
 
 
+## Klakk
+
+[Klakk](https://tryklakk.com/en/download/) plays mechanical keyboard sounds as you type on macOS and Windows. For a typing demo, capture the app audio if your recording or streaming setup supports it. A three-day trial starts at first launch, followed by a one-time purchase per platform.
+
 ## LofiLatte
 
 [LofiLatte](https://getapps.cafe/app/lofilatte) is a desktop app for macOS and Windows that generates endless lo-fi music live (beat, chords and piano, never the same loop twice) and lets you mix in rain, thunder, campfire and jungle ambience, each with its own volume, over changeable backdrops. Runs offline. Paid, closed source.

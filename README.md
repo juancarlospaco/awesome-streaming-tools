@@ -996,6 +996,10 @@ The same team makes [FakeComment](https://fakecomment.net/fake-live-chat), a hos
 [EmoteMaker](https://emotemaker.app/) is a free browser-based emote resizer and compressor for Twitch (112/56/28 px PNG & animated GIF, plus 72/36/18 px sub badges under 25 KB), Discord (128 px emoji under 256 KB & 320×320 APNG stickers under 512 KB), and 7TV/BTTV.
 All resizing and frame-by-frame GIF re-encoding run locally in your browser with byte-limit meters and 28 px dark/light chat previews—no account or file upload required. It also includes an optional credit-based [AI Emote Maker](https://emotemaker.app/generate/) (10 free credits on sign-in, then one-time packs from $4.99, no subscription).
 
+## YToolkit
+
+[YToolkit](https://ytoolkit.app) is a free set of 114 browser tools for video, audio, image and YouTube creators: compress, trim, merge, resize and convert video, normalize audio and remove noise, generate auto captions with Whisper, and analyze channels and find keywords for YouTube. The media tools run locally with WebAssembly and WebCodecs, so files are not uploaded; no signup, no watermark.
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

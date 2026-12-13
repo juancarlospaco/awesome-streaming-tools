@@ -909,6 +909,10 @@ It also has a free [emote resizer](https://animatedemotemaker.com/twitch-emote-r
 [Burncaps Teleprompter](https://burncaps.app/free-online-teleprompter?utm_source=awesomestreamingtools) is a free browser teleprompter for reading a prepared script while you film: paste it, set the speed in words a minute, mirror it for a teleprompter glass and fill the screen.
 It does not record, listen or follow your voice, and the script is never sent or saved. Free, with no sign-up.
 
+## MediaTranscode2
+
+[MediaTranscode2](https://mediatranscode.vercel.app/) compresses stream clips to a target file size or converts one clip into multiple MP4 resolutions. Guests can preview and download the results for free without a watermark. Supported jobs can run on the device, with server processing available for other jobs.
+
 ## Video Size Reducer
 
 [Video Size Reducer](https://video-size-reducer.com/) compresses a video to a target file size, such as Discord, email or WhatsApp limits, and returns an H.264 MP4 with no watermark. It takes MP4, MOV, WebM and MKV; compression runs on its servers, nothing to install.

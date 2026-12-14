@@ -1016,6 +1016,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [Kit SRT Clip Extractor](https://kit.chcbz.net/tools/clip-subtitle-extract/) takes the existing SRT for a stream recording and the in/out times of one continuous highlight. It trims cues at both boundaries, shifts them to the highlight’s zero point, and downloads a new SRT. It works in the browser with no sign-up, subtitle upload, ads, or watermarks. It does not edit video or join separate clips.
 
+
+## StemLUFS & stemlufs-cli
+
+[StemLUFS](https://stemlufs.com/loudness-penalty-checker) is a free, zero-upload browser ITU-R BS.1770-4 LUFS and 4x oversampled True Peak (dBTP) meter paired with an open-source zero-dependency MIT Python CLI ([stemlufs-cli](https://github.com/northbeam-dev/stemlufs-cli)) for checking YouTube (-14 LUFS), Twitch, Spotify, and podcast/ACX loudness compliance and clipping before upload. Local browser analysis and the CLI are free with no signup; optional paid cloud DSP mastering starts at $14.90 one-time for 5 tracks (stereo mixes only, no 4-stem separation).
 ## EmoteFit
 
 [EmoteFit](https://emotefit.com/) crops still images and animated GIFs for Twitch and Discord in your browser. Trim transparent padding and check light and dark chat previews at 28 px for emotes or 18 px for subscriber badges. Download a ZIP of Twitch sizes or a 128 px Discord emoji. Free, no sign-up, uploads, ads or watermarks. (Disclosure: submitted by the EmoteFit team.)

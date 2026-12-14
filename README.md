@@ -489,6 +489,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [Sekans](https://sekansmedia.com) is a Windows video editor for turning long stream recordings into finished videos. Drop in a 2-4 hour VOD and it cuts the dead air and silent parts automatically, generates captions, suggests a title, description and chapters, and keeps every cut editable on a normal multi-track timeline. A gaming preset protects quiet but active moments, and it can pick up OBS recordings as soon as you stop recording. The free version exports without a watermark; some extra tools are paid.
 
+## FacefxLive
+
+[FacefxLive](https://facefxlive.com/) is a lightweight Windows virtual camera app for OBS Studio, Twitch, and TikTok Live Studio that runs real-time 3D face filters, animated 3D headgear, and AI webcam effects locally at 60 FPS with zero cloud video uploads (free starter effects included; optional paid upgrades available).
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

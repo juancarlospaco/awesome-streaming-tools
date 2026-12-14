@@ -637,6 +637,10 @@ ranking the moments using signals that include chat activity.
 detects highlights, clips them (+ subtitles and cutting out silence) and delivers them 
 straight to your phone or web dashboard - currently for free.
 
+## plan.video
+
+[plan.video](https://plan.video/features/clip-studio) turns a past Twitch, Kick or YouTube stream into vertical clips in the browser. Paste the stream's link into Clip Studio and it finds the moments worth clipping from chat, how loud the stream gets and what viewers clipped, then cuts each one with captions; in a Valorant stream it also reads the killfeed for your multi-kills. Clips can be scheduled straight to TikTok, YouTube Shorts, Instagram and other networks. It has a free plan and is [open source](https://github.com/plan-video/plan-video) (AGPL-3.0). Its [free tools](https://plan.video/tools) need no account: Twitch and Kick clip downloaders, killfeed generators for Valorant, CS2 and other games, and a fake chat generator.
+
 ## TwitchRoulette
 
 [TwitchRoulette](https://twitchroulette.net) Spin the wheel and match with a random streamer with no viewers.

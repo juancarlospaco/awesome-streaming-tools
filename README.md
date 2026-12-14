@@ -637,6 +637,10 @@ ranking the moments using signals that include chat activity.
 detects highlights, clips them (+ subtitles and cutting out silence) and delivers them 
 straight to your phone or web dashboard - currently for free.
 
+## plan.video
+
+[plan.video](https://plan.video/features/clip-studio) turns a past Twitch, Kick or YouTube stream into vertical clips in the browser. Paste the stream's link into Clip Studio and it finds the moments worth clipping from chat, how loud the stream gets and what viewers clipped, then cuts each one with captions; in a Valorant stream it also reads the killfeed for your multi-kills. Clips can be scheduled straight to TikTok, YouTube Shorts, Instagram and other networks. It has a free plan and is [open source](https://github.com/plan-video/plan-video) (AGPL-3.0). Its [free tools](https://plan.video/tools) need no account: Twitch and Kick clip downloaders, killfeed generators for Valorant, CS2 and other games, and a fake chat generator.
+
 ## TwitchRoulette
 
 [TwitchRoulette](https://twitchroulette.net) Spin the wheel and match with a random streamer with no viewers.
@@ -1007,6 +1011,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 ## Kit SRT Clip Extractor
 
 [Kit SRT Clip Extractor](https://kit.chcbz.net/tools/clip-subtitle-extract/) takes the existing SRT for a stream recording and the in/out times of one continuous highlight. It trims cues at both boundaries, shifts them to the highlight’s zero point, and downloads a new SRT. It works in the browser with no sign-up, subtitle upload, ads, or watermarks. It does not edit video or join separate clips.
+
+## EmoteFit
+
+[EmoteFit](https://emotefit.com/) crops still images and animated GIFs for Twitch and Discord in your browser. Trim transparent padding and check light and dark chat previews at 28 px for emotes or 18 px for subscriber badges. Download a ZIP of Twitch sizes or a 128 px Discord emoji. Free, no sign-up, uploads, ads or watermarks. (Disclosure: submitted by the EmoteFit team.)
 
 # Twitch Extensions
 
@@ -1784,3 +1792,4 @@ $juancarlospaco
 :star: [@exp-lab-usa](https://github.com/exp-lab-usa '2026-12-02')	
 :star: [@biceroy](https://github.com/biceroy '2026-12-03')	
 :star: [@stlcours](https://github.com/stlcours '2026-12-03')	
+:star: [@SaulZhang](https://github.com/SaulZhang '2026-12-14')	

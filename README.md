@@ -1028,6 +1028,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [EmoteFit](https://emotefit.com/) crops still images and animated GIFs for Twitch and Discord in your browser. Trim transparent padding and check light and dark chat previews at 28 px for emotes or 18 px for subscriber badges. Download a ZIP of Twitch sizes or a 128 px Discord emoji. Free, no sign-up, uploads, ads or watermarks. (Disclosure: submitted by the EmoteFit team.)
 
+## PitchShiftLab
+
+[PitchShiftLab](https://pitchshiftlab.com/) changes the pitch and tempo of an audio file in your browser, independently of each other. Useful for karaoke and singing streams (move a backing track down a few semitones to fit your voice) or for slowing a song down to learn it on stream. Pitch goes ±12 semitones with cents fine-tuning, tempo 0.5x–2x without changing the key, with an A/B loop and an instant original/processed toggle; export as WAV or MP3. Files are processed locally and not uploaded. Free, no sign-up, ads or watermarks. (Disclosure: submitted by the PitchShiftLab developer.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

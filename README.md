@@ -1036,6 +1036,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [X Downloader](https://xdownloader.site/) saves public X (Twitter) videos and eligible X broadcast clips as HD MP4 files in your browser, with batch downloading for up to 10 links at once, post screenshots, and local 192 kbps MP3 audio extraction via `ffmpeg.wasm` (no file upload). Useful for pulling public social clips into OBS media sources, stream reaction segments, or cross-platform edits; it also supports YouTube videos and Shorts (up to 1080p), TikTok without watermarks, Instagram and Facebook Reels, and Threads. Free, no sign-up, ads or watermarks. (Disclosure: submitted by the X Downloader maintainer.)
 
+## Offline GIF Editor
+
+[Offline GIF Editor](https://offlinegifeditor.com/) is a 100% client-side browser GIF and clip studio for streamers and community managers: capture screen or video to GIF, compress animated emotes to exact Discord 256 KB and Slack 128 KiB budgets using `gifsicle-wasm`, remove backgrounds, add keyframed blur or kinetic captions, and export WebP, APNG, sprite sheets, or WebCodecs MP4. Free, zero uploads, zero sign-up, zero ads, and zero watermarks. (Disclosure: submitted by the Offline GIF Editor creator.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

@@ -203,6 +203,10 @@ The streamer chooses what each teammate can edit. The free plan includes one ove
 
 [Nexus Control Center](https://monsonfab.com/nexus/) is a free, MIT-licensed simulated sci-fi control-center dashboard in a single HTML file: animated resource charts, eight agent cards, a node grid, an event log and a terminal that reacts to typed commands (status, run diagnostics, boost load, scale up). All data is random and simulated, and it makes no network requests. Use it as an OBS Browser source (Local file or URL) and right-click Interact to type live. Source and Mac app: [GitHub](https://github.com/monsonfab/nexus-control-center).
 
+## Pixel Stream Starter
+
+[Pixel Stream Starter](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/STREAM.md) includes a free 1920 × 1080 pixel art starting screen for OBS Studio. Add the English or Japanese PNG as an Image source, or put a Text source over the blank version for your own title. The ZIP also includes a transparent 16:9 webcam frame and two dragon reactions sized for Twitch and Discord. No account or credit required.
+
 # Fiver Twitch Store
 
 Anything you need for a few dollars

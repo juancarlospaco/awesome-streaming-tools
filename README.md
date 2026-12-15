@@ -1032,6 +1032,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [PitchShiftLab](https://pitchshiftlab.com/) changes the pitch and tempo of an audio file in your browser, independently of each other. Useful for karaoke and singing streams (move a backing track down a few semitones to fit your voice) or for slowing a song down to learn it on stream. Pitch goes ±12 semitones with cents fine-tuning, tempo 0.5x–2x without changing the key, with an A/B loop and an instant original/processed toggle; export as WAV or MP3. Files are processed locally and not uploaded. Free, no sign-up, ads or watermarks. (Disclosure: submitted by the PitchShiftLab developer.)
 
+## LiveGen OBS Audio Sync Test
+
+[LiveGen OBS Audio Sync Test](https://livegen.ai/guides/obs-audio-sync-test) is a free browser tool for checking webcam and microphone timing. Record a single clap in OBS, open the short recording locally, then mark when your hands touch and when the clap starts. The calculator tells you which source is early and suggests a mic sync offset or video delay. You can also type in timestamps without loading a file. No account, watermark or video upload is required. LiveGen's separate AI camera effects use credits. I am submitting this on behalf of the LiveGen team, with AI assistance.
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

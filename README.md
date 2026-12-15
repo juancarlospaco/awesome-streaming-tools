@@ -1032,6 +1032,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [PitchShiftLab](https://pitchshiftlab.com/) changes the pitch and tempo of an audio file in your browser, independently of each other. Useful for karaoke and singing streams (move a backing track down a few semitones to fit your voice) or for slowing a song down to learn it on stream. Pitch goes ±12 semitones with cents fine-tuning, tempo 0.5x–2x without changing the key, with an A/B loop and an instant original/processed toggle; export as WAV or MP3. Files are processed locally and not uploaded. Free, no sign-up, ads or watermarks. (Disclosure: submitted by the PitchShiftLab developer.)
 
+## X Downloader
+
+[X Downloader](https://xdownloader.site/) saves public X (Twitter) videos and eligible X broadcast clips as HD MP4 files in your browser, with batch downloading for up to 10 links at once, post screenshots, and local 192 kbps MP3 audio extraction via `ffmpeg.wasm` (no file upload). Useful for pulling public social clips into OBS media sources, stream reaction segments, or cross-platform edits; it also supports YouTube videos and Shorts (up to 1080p), TikTok without watermarks, Instagram and Facebook Reels, and Threads. Free, no sign-up, ads or watermarks. (Disclosure: submitted by the X Downloader maintainer.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

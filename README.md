@@ -617,6 +617,11 @@ No signup, no account, nothing to install — it runs entirely in the browser, a
 [ImageBranch emote and badge size chart](https://imagebranch.com/tools/emote-sizes?utm_source=github&utm_medium=awesome-list) lists the upload sizes and file limits for Twitch, Kick, YouTube memberships, Discord, 7TV, BTTV and FFZ in one table, each linked to a free resizer that runs in your browser.
 Drop a whole set of PNGs and get every size in one ZIP, with a dark and light chat preview at the real size (28 px emotes, 18 px badges) and any file over the platform's limit flagged. It also covers Twitch sub and Bits badges, Kick emotes and YouTube membership emoji and loyalty badges. Nothing is uploaded, no sign-up, no watermark. (Disclosure: I built this tool.)
 
+## EmoteStudio (emotestud.io)
+
+[EmoteStudio](https://emotestud.io) turns your own photo into a chat emote: it removes the background, lets you crop and adjust it with a live light/dark chat preview, and downloads PNGs sized for Twitch, Discord, Slack, YouTube and Kick.
+It also makes free Spin, Shake and Bounce GIFs and has a [GIF optimizer](https://emotestud.io/gif-optimizer/) that shrinks animated emotes to fit Slack, Discord, Twitch, 7TV and Kick limits. Free, no sign-up, no watermark on free downloads; an optional $3.99 24-hour pass unlocks more animations.
+
 ## ReStream
 
 [ReStream](https://restream.io) re-streams your stream into several platforms for free,

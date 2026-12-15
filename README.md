@@ -1049,6 +1049,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [Offline GIF Editor](https://offlinegifeditor.com/) is a 100% client-side browser GIF and clip studio for streamers and community managers: capture screen or video to GIF, compress animated emotes to exact Discord 256 KB and Slack 128 KiB budgets using `gifsicle-wasm`, remove backgrounds, add keyframed blur or kinetic captions, and export WebP, APNG, sprite sheets, or WebCodecs MP4. Free, zero uploads, zero sign-up, zero ads, and zero watermarks. (Disclosure: submitted by the Offline GIF Editor creator.)
 
+## LocalFileKit
+
+[LocalFileKit](https://www.getlocalfilekit.com/) is a set of free file tools that run in your browser, so stream recordings and clips are never uploaded. Compress a video before posting it, turn a short clip into a GIF, or pull the audio out of a VOD as MP3 (the video tools run on FFmpeg.wasm locally). It also compresses, resizes and converts images such as thumbnails and overlays (JPG, PNG, WebP, AVIF, GIF) and merges or splits PDFs. Free, no sign-up. (Disclosure: I built this tool.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

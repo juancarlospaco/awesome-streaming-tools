@@ -1065,6 +1065,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [Marly Clip Hook Grader](https://marly.studio/tools/clip-hook-grader?utm_source=github&utm_medium=referral) is a free, ad-free, no-signup browser tool for streamers that scores a short clip's opening hook line for filler starts, context dependency, and 3-second retention punch before you post to Shorts, TikTok, or Reels. Part of [Marly Studio](https://marly.studio/?utm_source=github&utm_medium=referral), which also cuts Twitch and Kick VODs into 1080x1920 up-to-60fps vertical MP4 clips (guest VOD jobs are free with no sign-up and carry a small brand watermark; paid plans remove it). (Disclosure: I built this tool.)
 
+## Magic Hour
+
+[Magic Hour](https://magichour.ai) is a browser-based AI video, image, and audio creation and editing platform for creators and streamers. It offers [AI Video Editor](https://magichour.ai/products/ai-video-editor), [Lip Sync](https://magichour.ai/products/lip-sync), image-to-video, talking photo, face swap, and automatic captions/subtitles for turning clips, thumbnails, and stream highlights into ready-to-post videos without local GPU hardware. Basic accounts include 300 signup credits (plus up to 7 daily 100-credit claims), with optional non-expiring credit packs and paid plans. (Disclosure: I am affiliated with Magic Hour.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

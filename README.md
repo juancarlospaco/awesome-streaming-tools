@@ -1061,6 +1061,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [VTT to SRT & TXT Converter](https://vimeodownloader.app/tools/vtt-to-srt/) is a free, 100% browser-based, no-upload WebVTT (`.vtt`) to SubRip (`.srt`) and plain-text (`.txt`) subtitle converter. Drop in WebVTT files exported from VODs, recordings, or streaming platforms to strip `WEBVTT`/`NOTE`/`STYLE`/`REGION` headers and `<v>`/`<c>` cue tags, normalize `HH:MM:SS,mmm` timestamps for NLEs and players, or export clean deduplicated `.txt` transcripts from rolling captions. Runs entirely locally in the browser (works offline once loaded), with no sign-up, uploads, ads, or watermarks. (Disclosure: I built this tool.)
 
+## Marly Clip Hook Grader
+
+[Marly Clip Hook Grader](https://marly.studio/tools/clip-hook-grader?utm_source=github&utm_medium=referral) is a free, ad-free, no-signup browser tool for streamers that scores a short clip's opening hook line for filler starts, context dependency, and 3-second retention punch before you post to Shorts, TikTok, or Reels. Part of [Marly Studio](https://marly.studio/?utm_source=github&utm_medium=referral), which also cuts Twitch and Kick VODs into 1080x1920 up-to-60fps vertical MP4 clips (guest VOD jobs are free with no sign-up and carry a small brand watermark; paid plans remove it). (Disclosure: I built this tool.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

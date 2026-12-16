@@ -1057,6 +1057,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [VideoTranslator.org](https://videotranslator.org/) translates stream VODs, YouTube clips, and long-form recordings (up to 120 minutes / 2 GB) into editable subtitles (`SRT`, `VTT`, `ASS`), burned-in bilingual MP4s, and optional [AI voice dubbing](https://videotranslator.org/ai-video-dubbing) across 31 languages with background music ducking. It also includes a permanently free [AI SRT Translator](https://videotranslator.org/tools/srt-translator) (up to 50 cues without sign-up / 500 cues with a free account) and browser-side `FFmpeg.wasm` media converters; full cloud video translation starts with 100 free trial credits + a 2-minute preview and optional non-expiring pay-as-you-go packs from $2. (Disclosure: I built this tool.)
 
+## VTT to SRT & TXT Converter
+
+[VTT to SRT & TXT Converter](https://vimeodownloader.app/tools/vtt-to-srt/) is a free, 100% browser-based, no-upload WebVTT (`.vtt`) to SubRip (`.srt`) and plain-text (`.txt`) subtitle converter. Drop in WebVTT files exported from VODs, recordings, or streaming platforms to strip `WEBVTT`/`NOTE`/`STYLE`/`REGION` headers and `<v>`/`<c>` cue tags, normalize `HH:MM:SS,mmm` timestamps for NLEs and players, or export clean deduplicated `.txt` transcripts from rolling captions. Runs entirely locally in the browser (works offline once loaded), with no sign-up, uploads, ads, or watermarks. (Disclosure: I built this tool.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

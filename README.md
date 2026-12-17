@@ -1073,6 +1073,11 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [cv.cm Small Text Generator](https://cv.cm/en/small-text/) turns what you type into tiny Unicode letters (superscript, subscript or small caps) that paste as plain text into a stream title, chat message, panel or Discord name, and it tells you which letters a style has no tiny version of. The same site has an [upside-down and mirror text](https://cv.cm/en/upside-down-text/) tool and a [Zalgo glitch text](https://cv.cm/en/zalgo-text/) generator with a remover. Free, no account, everything runs in the browser.
 
+## Doodraw PNGtuber Maker & Animated Emote Maker
+
+[Doodraw PNGtuber Maker](https://doodraw.com/pngtuber-maker/) makes a simple PNGTuber in the browser: draw, type or drop a picture for the idle, talking and optional blink states, and the lines get a looping hand-drawn wiggle. Test the mouth with your microphone or a hold-to-talk button, then download transparent APNG or GIF files for veadotube mini, or a sprite sheet for PNGTuber Plus.
+The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-maker/) that turns a drawing or a picture into a wiggling, transparent emote and downloads GIFs at the Discord (128 px) and Twitch (112, 56, 28 px) sizes, with the file size checked against each limit. Both are free, with no account, no watermark and nothing uploaded. (Disclosure: I'm one of the Doodraw developers.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

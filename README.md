@@ -1073,6 +1073,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [cv.cm Small Text Generator](https://cv.cm/en/small-text/) turns what you type into tiny Unicode letters (superscript, subscript or small caps) that paste as plain text into a stream title, chat message, panel or Discord name, and it tells you which letters a style has no tiny version of. The same site has an [upside-down and mirror text](https://cv.cm/en/upside-down-text/) tool and a [Zalgo glitch text](https://cv.cm/en/zalgo-text/) generator with a remover. Free, no account, everything runs in the browser.
 
+## Keguang OBS Timer
+
+[Keguang (刻光)](https://keguang-obs-timer-cn.pages.dev/) is a free Chinese-language editor that exports a countdown as a standalone HTML file for an OBS Browser Source. For short and long breaks, export two files, add each to a separate scene as a new local Browser Source, and enable “Refresh browser when scene becomes active” on both. Each timer restarts when you switch back and works offline. You can set a message to display at zero. Disclosure: I help with outreach for Keguang.
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

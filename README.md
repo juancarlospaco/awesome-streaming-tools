@@ -1069,6 +1069,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [Magic Hour](https://magichour.ai) is a browser-based AI video, image, and audio creation and editing platform for creators and streamers. It offers [AI Video Editor](https://magichour.ai/products/ai-video-editor), [Lip Sync](https://magichour.ai/products/lip-sync), image-to-video, talking photo, face swap, and automatic captions/subtitles for turning clips, thumbnails, and stream highlights into ready-to-post videos without local GPU hardware. Basic accounts include 300 signup credits (plus up to 7 daily 100-credit claims), with optional non-expiring credit packs and paid plans. (Disclosure: I am affiliated with Magic Hour.)
 
+## cv.cm Small Text Generator
+
+[cv.cm Small Text Generator](https://cv.cm/en/small-text/) turns what you type into tiny Unicode letters (superscript, subscript or small caps) that paste as plain text into a stream title, chat message, panel or Discord name, and it tells you which letters a style has no tiny version of. The same site has an [upside-down and mirror text](https://cv.cm/en/upside-down-text/) tool and a [Zalgo glitch text](https://cv.cm/en/zalgo-text/) generator with a remover. Free, no account, everything runs in the browser.
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

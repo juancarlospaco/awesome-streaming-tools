@@ -1073,6 +1073,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [cv.cm Small Text Generator](https://cv.cm/en/small-text/) turns what you type into tiny Unicode letters (superscript, subscript or small caps) that paste as plain text into a stream title, chat message, panel or Discord name, and it tells you which letters a style has no tiny version of. The same site has an [upside-down and mirror text](https://cv.cm/en/upside-down-text/) tool and a [Zalgo glitch text](https://cv.cm/en/zalgo-text/) generator with a remover. Free, no account, everything runs in the browser.
 
+## SpokesX
+
+[SpokesX](https://www.spokesx.com) is a browser-based AI spokesperson video creation and marketing workspace for creators, streamers, and small teams, featuring reusable AIGC actors, Spokesperson and Prompt video modes (Seedance, Veo, Nano Banana 2), pre-run credit quotes, pre-publish review, and direct MP4 downloads. It also provides six free, no-signup browser tools at [SpokesX Free Video Tools](https://www.spokesx.com/tools) — including a [9:16 Safe Zone & Video Specs Checker](https://www.spokesx.com/tools/short-form-video-specs-checker), [Spokesperson Script Timer](https://www.spokesx.com/tools/ai-spokesperson-script-timer), and [Hook & CTA A/B Test Matrix Planner](https://www.spokesx.com/tools/ai-video-hook-ab-test-matrix-planner) — for Shorts, TikTok, and Reels pre-production QA; AI video generation requires a paid plan starting at $49/month. (Disclosure: I am affiliated with SpokesX.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

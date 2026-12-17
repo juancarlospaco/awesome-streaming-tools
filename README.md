@@ -1073,6 +1073,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [cv.cm Small Text Generator](https://cv.cm/en/small-text/) turns what you type into tiny Unicode letters (superscript, subscript or small caps) that paste as plain text into a stream title, chat message, panel or Discord name, and it tells you which letters a style has no tiny version of. The same site has an [upside-down and mirror text](https://cv.cm/en/upside-down-text/) tool and a [Zalgo glitch text](https://cv.cm/en/zalgo-text/) generator with a remover. Free, no account, everything runs in the browser.
 
+## SpokesX
+
+[SpokesX](https://www.spokesx.com) is a browser-based AI spokesperson video creation and marketing workspace for creators, streamers, and small teams, featuring reusable AIGC actors, Spokesperson and Prompt video modes (Seedance, Veo, Nano Banana 2), pre-run credit quotes, pre-publish review, and direct MP4 downloads. It also provides six free, no-signup browser tools at [SpokesX Free Video Tools](https://www.spokesx.com/tools) — including a [9:16 Safe Zone & Video Specs Checker](https://www.spokesx.com/tools/short-form-video-specs-checker), [Spokesperson Script Timer](https://www.spokesx.com/tools/ai-spokesperson-script-timer), and [Hook & CTA A/B Test Matrix Planner](https://www.spokesx.com/tools/ai-video-hook-ab-test-matrix-planner) — for Shorts, TikTok, and Reels pre-production QA; AI video generation requires a paid plan starting at $49/month. (Disclosure: I am affiliated with SpokesX.)
+
 ## Keguang OBS Timer
 
 [Keguang (刻光)](https://keguang-obs-timer-cn.pages.dev/) is a free Chinese-language editor that exports a countdown as a standalone HTML file for an OBS Browser Source. For short and long breaks, export two files, add each to a separate scene as a new local Browser Source, and enable “Refresh browser when scene becomes active” on both. Each timer restarts when you switch back and works offline. You can set a message to display at zero. Disclosure: I help with outreach for Keguang.

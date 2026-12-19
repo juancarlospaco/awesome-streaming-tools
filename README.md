@@ -490,6 +490,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [![](https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/stagedeck-hero.png)](https://srdjankotarlic.github.io/stagedeck/)
 
+## PrompterDeck
+
+[PrompterDeck](https://srdjankotarlic.github.io/prompterdeck/) is a desktop teleprompter for Windows and Mac that follows your words with offline speech recognition. Read on a second screen or teleprompter glass, under your webcam, or in an OBS dock, and control it from a phone. It can also show PowerPoint speaker notes. Following your words needs a recent graphics card or Apple silicon. The installers are paid ($2 once on itch.io); the [source code](https://github.com/srdjankotarlic/prompterdeck) is open (MIT). (Disclosure: submitted by the developer.)
+
 ## Sekans
 
 [Sekans](https://sekansmedia.com) is a Windows video editor for turning long stream recordings into finished videos. Drop in a 2-4 hour VOD and it cuts the dead air and silent parts automatically, generates captions, suggests a title, description and chapters, and keeps every cut editable on a normal multi-track timeline. A gaming preset protects quiet but active moments, and it can pick up OBS recordings as soon as you stop recording. The free version exports without a watermark; some extra tools are paid.

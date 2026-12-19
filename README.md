@@ -1089,7 +1089,7 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 
 ## PepeHost
 
-[PepeHost](https://pepehost.eu/en/) is Minecraft server hosting in Europe, with servers in Germany, for streamers who want their own server to play on with their Twitch, YouTube or Kick community. It runs on a Pterodactyl web panel with console, file manager, a plugin installer, and extra ports for plugins such as voice chat or a web map. There is a 7-day free test server, and plans start at €0.99 per week. Code PEPEHOST10 adds 10% extra balance to top-ups. Paid, closed source. (Disclosure: I run PepeHost.)
+[PepeHost](https://pepehost.eu/en/) is Minecraft server hosting in Europe, with servers in Germany and Poland, for streamers who want their own server to play on with their Twitch, YouTube or Kick community. It runs on a Pterodactyl web panel with console, file manager, a plugin installer, and extra ports for plugins such as voice chat or a web map. There is a 7-day free test server, and plans start at €0.99 per week. Code PEPEHOST10 adds 10% extra balance to top-ups. Paid, closed source. (Disclosure: I run PepeHost.)
 
 # Twitch Extensions
 

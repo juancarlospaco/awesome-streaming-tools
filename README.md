@@ -1087,6 +1087,10 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 
 [Keguang (刻光)](https://keguang-obs-timer-cn.pages.dev/) is a free Chinese-language editor that exports a countdown as a standalone HTML file for an OBS Browser Source. For short and long breaks, export two files, add each to a separate scene as a new local Browser Source, and enable “Refresh browser when scene becomes active” on both. Each timer restarts when you switch back and works offline. You can set a message to display at zero. Disclosure: I help with outreach for Keguang.
 
+## PepeHost
+
+[PepeHost](https://pepehost.eu/en/) is Minecraft server hosting in Europe, with servers in Germany, for streamers who want their own server to play on with their Twitch, YouTube or Kick community. It runs on a Pterodactyl web panel with console, file manager, a plugin installer, and extra ports for plugins such as voice chat or a web map. There is a 7-day free test server, and plans start at €0.99 per week. Code PEPEHOST10 adds 10% extra balance to top-ups. Paid, closed source. (Disclosure: I run PepeHost.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

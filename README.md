@@ -1087,6 +1087,10 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 
 [Keguang (刻光)](https://keguang-obs-timer-cn.pages.dev/) is a free Chinese-language editor that exports a countdown as a standalone HTML file for an OBS Browser Source. For short and long breaks, export two files, add each to a separate scene as a new local Browser Source, and enable “Refresh browser when scene becomes active” on both. Each timer restarts when you switch back and works offline. You can set a message to display at zero. Disclosure: I help with outreach for Keguang.
 
+## Caught
+
+[Caught](https://caught.studio) clips Twitch, Kick and YouTube streams while they are live, for clippers and streamers. You add a channel once; when it goes live Caught watches chat, and when chat spikes an AI editor judges the moment, cuts it to a vertical 9:16 clip with captions and a hook, and sends it to your phone, about 80 seconds later on median. Each moment is cut five ways so two clippers on the same streamer don't post the same video, and it shows which streamers run paid clipping campaigns. Free plan: one clip every day with no watermark and no card; paid plans from $9.99 a month. (Disclosure: I made Caught.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

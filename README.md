@@ -218,6 +218,10 @@ Anything you need for a few dollars
 
 # Desktop Apps
 
+## Meld Studio
+
+[Meld Studio](https://meldstudio.co/) is a free live streaming and recording app for macOS and Windows, with a modern interface, multistreaming to Twitch, YouTube and other platforms, and vertical streaming for TikTok and YouTube Shorts.
+
 ## NerdyTeK Music
 
 [NerdyTeK Music](https://github.com/NerdyTeK/NerdyTeK-Music) is a free Windows app for streamers who play music on stream. A small now-playing bar sits on top of your game, so when chat asks "what song is this?" you can see it right away, and you can skip a song or turn the music down without alt-tabbing out of the game. It works with Apple Music, Spotify and other players that show up in Windows' media controls, plus VLC, and it has a full-screen visualizer that moves with the music. Windows 10/11, no installer, no account; the only internet call is an optional album-cover lookup that can be switched off. Made with AI help.

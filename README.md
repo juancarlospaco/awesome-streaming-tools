@@ -498,6 +498,11 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [FacefxLive](https://facefxlive.com/) is a lightweight Windows virtual camera app for OBS Studio, Twitch, and TikTok Live Studio that runs real-time 3D face filters, animated 3D headgear, and AI webcam effects locally at 60 FPS with zero cloud video uploads (free starter effects included; optional paid upgrades available).
 
+## Octocast Studio
+
+[Octocast Studio](https://octocaststudio.com/) is a streaming and recording app for Windows 10/11. It can put a PS5 on stream without a capture card (over your home network, with a spare Twitch account and one setting changed on the console), captures PC games, screens and cameras, and sends to Twitch, YouTube, Kick and TikTok from your own PC, so each destination uses your upload bandwidth. Scenes can be imported from OBS Studio. Closed source, freemium: the free plan needs no account and streams to two platforms at once up to 1080p, with a three-second end card and no watermark.
+
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

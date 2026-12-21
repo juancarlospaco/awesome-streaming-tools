@@ -780,6 +780,12 @@ Drop the URL into an OBS "Browser Source" and it visualizes your stream's audio.
 Includes customizable scenes and savable presets.
 
 
+## SoundFlick
+
+[SoundFlick](https://soundflick.com/) is a free browser-local audio visualizer and synced lyric video studio.
+Exports 16:9, 9:16, and 1:1 1080p MP4s directly in the browser with zero server uploads and no signup required.
+
+
 ## VoiceNotebook
 
 [VoiceNotebook](https://voicenotebook.com) can save transcriptions of your streams in real time automatically for free,

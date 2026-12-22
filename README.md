@@ -1110,6 +1110,10 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 
 [Keguang (刻光)](https://keguang-obs-timer-cn.pages.dev/) is a free Chinese-language editor that exports a countdown as a standalone HTML file for an OBS Browser Source. For short and long breaks, export two files, add each to a separate scene as a new local Browser Source, and enable “Refresh browser when scene becomes active” on both. Each timer restarts when you switch back and works offline. You can set a message to display at zero. Disclosure: I help with outreach for Keguang.
 
+## VideoClipper
+
+[VideoClipper](https://videoclipper.co/) is an ad-free, watermark-free browser video clipper for cutting exact timestamp segments from YouTube (including Shorts and completed `/live/` replays), Twitch clips & public VODs, and Kick clips without downloading the full video first. Supports a `youtube.com` → `videoclipper.co` URL shortcut, works on desktop and mobile browsers, and auto-deletes private exports after 24 hours. Guests get 1 free 720p MP4 YouTube clip/day (1–60s, no signup, no watermark); optional one-time credit packs start at $4.99 (no subscription) for 1080p–4K native 60fps, cuts up to 60 minutes, MP3/Opus audio, and 9:16 vertical layouts with auto captions. (Disclosure: I built this tool.)
+
 ## Audio Visualizer Online
 
 [Audio Visualizer Online](https://audiovisualizeronline.com/live-audio-visualizer) is a free, zero-signup browser-local audio visualizer powered by Web Audio API, WebGL2 shaders, and WebCodecs. Streamers can run [Live Audio Visualizer](https://audiovisualizeronline.com/live-audio-visualizer) directly from microphone or tab audio in an OBS Browser Source, or export lossless 32-bit RGBA straight-alpha MOV overlays via [Transparent Audio Visualizer](https://audiovisualizeronline.com/transparent-audio-visualizer) with no watermark or server uploads. (Disclosure: I am the creator of Audio Visualizer Online.)

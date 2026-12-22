@@ -1091,6 +1091,11 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 
 [Keguang (刻光)](https://keguang-obs-timer-cn.pages.dev/) is a free Chinese-language editor that exports a countdown as a standalone HTML file for an OBS Browser Source. For short and long breaks, export two files, add each to a separate scene as a new local Browser Source, and enable “Refresh browser when scene becomes active” on both. Each timer restarts when you switch back and works offline. You can set a message to display at zero. Disclosure: I help with outreach for Keguang.
 
+## TikTok Diamonds Calculator
+
+[TikTok Diamonds Calculator](https://tik.tools/tiktok-diamonds-calculator) converts TikTok LIVE diamonds to USD and back while you type, so you can see what a gift cost the viewer and roughly what it pays you as the streamer. Amounts are estimates before taxes and any agency share. Free, works in the browser, no sign-up.
+The same team keeps an open [TikTok gift list](https://github.com/tiktool/tiktok-gift-list) (MIT, JSON and CSV) with coin prices for common gifts and the coins needed for gifter levels 1 to 50, handy for goals and alert thresholds in OBS overlays. (Disclosure: submitted by the TikTools team, the rest of the site also has paid plans.)
+
 ## Caught
 
 [Caught](https://caught.studio) clips Twitch, Kick and YouTube streams while they are live, for clippers and streamers. You add a channel once; when it goes live Caught watches chat, and when chat spikes an AI editor judges the moment, cuts it to a vertical 9:16 clip with captions and a hook, and sends it to your phone, about 80 seconds later on median. Each moment is cut five ways so two clippers on the same streamer don't post the same video, and it shows which streamers run paid clipping campaigns. Free plan: one clip every day with no watermark and no card; paid plans from $9.99 a month. (Disclosure: I made Caught.)

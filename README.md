@@ -967,6 +967,11 @@ Free plan to try it: process, edit and preview clips, and the first export is fr
 [GetYouTubeTranscript](https://getyoutubetranscript.com/) pulls the captions of a YouTube video or past livestream as text with timestamps, and exports TXT, SRT or VTT files, which helps when writing show notes, picking clip moments or re-uploading a VOD with subtitles. It can also translate the transcript and summarize the stream with AI.
 Visitors can fetch a few transcripts a day without signing up; new accounts get 100 one-time free credits, paid plans from $5/mo.
 
+## TranscriptFetch
+
+[TranscriptFetch](https://transcriptfetch.com) gets the transcript of a YouTube video or past livestream with timestamps, and does the same for TikTok and Instagram videos. When a video has no captions it transcribes the audio. It is an API with a hosted MCP server for AI assistants, which helps when writing show notes or finding clip moments in a VOD.
+New accounts get 50 free credits with no card, failed requests cost nothing, and paid plans start at $5/mo. (Disclosure: I work on TranscriptFetch.)
+
 ## EasyClippers
 
 [EasyClippers](https://easyclippers.com) clips a Twitch, Kick or YouTube stream while it is still live: it records from the channel link in the cloud, so nothing extra runs on your PC, and turns the moments worth posting into captioned vertical shorts for TikTok, YouTube Shorts and Reels, during the stream (a moment you clip is ready in a couple of minutes), with your facecam over the gameplay. It can post them for you, and it also takes past Twitch and Kick broadcasts.

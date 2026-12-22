@@ -208,6 +208,10 @@ The streamer chooses what each teammate can edit. The free plan includes one ove
 
 [Pixel Stream Starter](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/STREAM.md) includes a free 1920 × 1080 pixel art starting screen for OBS Studio. Add the English or Japanese PNG as an Image source, or put a Text source over the blank version for your own title. The ZIP also includes a transparent 16:9 webcam frame and two dragon reactions sized for Twitch and Discord. No account or credit required.
 
+## aq studio
+
+[aq studio](https://aq.chat/) turns plain-English prompts or reference images into custom stream overlays, animated alerts and chat widgets. Add a scene to OBS, Streamlabs or Meld as a browser source. Design changes appear without replacing the link. The free plan includes 300 AI credits per month and two weeks of live use. After that, live use starts at $15/month.
+
 # Fiver Twitch Store
 
 Anything you need for a few dollars

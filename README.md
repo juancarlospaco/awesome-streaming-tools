@@ -1115,6 +1115,10 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 
 [Keguang (刻光)](https://keguang-obs-timer-cn.pages.dev/) is a free Chinese-language editor that exports a countdown as a standalone HTML file for an OBS Browser Source. For short and long breaks, export two files, add each to a separate scene as a new local Browser Source, and enable “Refresh browser when scene becomes active” on both. Each timer restarts when you switch back and works offline. You can set a message to display at zero. Disclosure: I help with outreach for Keguang.
 
+## StreamerRankings
+
+[StreamerRankings](https://streamerrankings.com) is a free statistics and ranking site for Twitch and Kick channels. It has channel profiles with viewer stats and past streams, top lists by game and language, a channel comparison, a raid finder and a game picker. Streamers can claim their profile and add a free OBS browser source that shows their rank and vote link. Browsing needs no account. (Disclosure: I run StreamerRankings.)
+
 ## VideoClipper
 
 [VideoClipper](https://videoclipper.co/) is an ad-free, watermark-free browser video clipper for cutting exact timestamp segments from YouTube (including Shorts and completed `/live/` replays), Twitch clips & public VODs, and Kick clips without downloading the full video first. Supports a `youtube.com` → `videoclipper.co` URL shortcut, works on desktop and mobile browsers, and auto-deletes private exports after 24 hours. Guests get 1 free 720p MP4 YouTube clip/day (1–60s, no signup, no watermark); optional one-time credit packs start at $4.99 (no subscription) for 1080p–4K native 60fps, cuts up to 60 minutes, MP3/Opus audio, and 9:16 vertical layouts with auto captions. (Disclosure: I built this tool.)

@@ -222,6 +222,10 @@ Anything you need for a few dollars
 
 [vMix](https://www.vmix.com/) is live video production and streaming software for Windows with multi-camera mixing, titles, and recording.
 
+## Meld Studio
+
+[Meld Studio](https://meldstudio.co/) is a free live streaming and recording app for macOS and Windows, with a modern interface, multistreaming to Twitch, YouTube and other platforms, and vertical streaming for TikTok and YouTube Shorts.
+
 ## NerdyTeK Music
 
 [NerdyTeK Music](https://github.com/NerdyTeK/NerdyTeK-Music) is a free Windows app for streamers who play music on stream. A small now-playing bar sits on top of your game, so when chat asks "what song is this?" you can see it right away, and you can skip a song or turn the music down without alt-tabbing out of the game. It works with Apple Music, Spotify and other players that show up in Windows' media controls, plus VLC, and it has a full-screen visualizer that moves with the music. Windows 10/11, no installer, no account; the only internet call is an optional album-cover lookup that can be switched off. Made with AI help.
@@ -506,6 +510,11 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [FacefxLive](https://facefxlive.com/) is a lightweight Windows virtual camera app for OBS Studio, Twitch, and TikTok Live Studio that runs real-time 3D face filters, animated 3D headgear, and AI webcam effects locally at 60 FPS with zero cloud video uploads (free starter effects included; optional paid upgrades available).
 
+## Octocast Studio
+
+[Octocast Studio](https://octocaststudio.com/) is a streaming and recording app for Windows 10/11. It can put a PS5 on stream without a capture card (over your home network, with a spare Twitch account and one setting changed on the console), captures PC games, screens and cameras, and sends to Twitch, YouTube, Kick and TikTok from your own PC, so each destination uses your upload bandwidth. Scenes can be imported from OBS Studio. Closed source, freemium: the free plan needs no account and streams to two platforms at once up to 1080p, with a three-second end card and no watermark.
+
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac
@@ -568,6 +577,10 @@ One link adds it to OBS as a Browser Source that talks when you talk and blinks 
 
 [Emote Resizer](https://emoteresize.com) is a free, fully client-side tool that resizes one image into every Twitch, Discord, 7TV/BTTV/FFZ, and Slack emote/badge/sticker size.
 Handles PNG and animated GIF, batch processing, and automatic compression. Nothing is uploaded — everything runs in your browser.
+
+## GifSizer
+
+[GifSizer](https://gifsizer.com/twitch-emote-resizer) is a free, browser-only GIF compressor and emote/badge/banner resizer for Twitch (112/56/28 px emotes under 1 MB, 72/36/18 px sub badges), Kick, BTTV, Discord, and Telegram video stickers. Powered by Gifsicle compiled to WebAssembly, it compresses animations to exact KB/MB caps locally with zero uploads, no ads, no watermarks, and no sign-up. (Disclosure: I built this tool.)
 
 ## TinyTools Background Remover
 
@@ -788,6 +801,12 @@ Drop the URL into an OBS "Browser Source" and it visualizes your stream's audio.
 Includes customizable scenes and savable presets.
 
 
+## SoundFlick
+
+[SoundFlick](https://soundflick.com/) is a free browser-local audio visualizer and synced lyric video studio.
+Exports 16:9, 9:16, and 1:1 1080p MP4s directly in the browser with zero server uploads and no signup required.
+
+
 ## VoiceNotebook
 
 [VoiceNotebook](https://voicenotebook.com) can save transcriptions of your streams in real time automatically for free,
@@ -963,10 +982,15 @@ Free plan to try it: process, edit and preview clips, and the first export is fr
 [GetYouTubeTranscript](https://getyoutubetranscript.com/) pulls the captions of a YouTube video or past livestream as text with timestamps, and exports TXT, SRT or VTT files, which helps when writing show notes, picking clip moments or re-uploading a VOD with subtitles. It can also translate the transcript and summarize the stream with AI.
 Visitors can fetch a few transcripts a day without signing up; new accounts get 100 one-time free credits, paid plans from $5/mo.
 
+## TranscriptFetch
+
+[TranscriptFetch](https://transcriptfetch.com) gets the transcript of a YouTube video or past livestream with timestamps, and does the same for TikTok and Instagram videos. When a video has no captions it transcribes the audio. It is an API with a hosted MCP server for AI assistants, which helps when writing show notes or finding clip moments in a VOD.
+New accounts get 50 free credits with no card, failed requests cost nothing, and paid plans start at $5/mo. (Disclosure: I work on TranscriptFetch.)
+
 ## EasyClippers
 
-[EasyClippers](https://easyclippers.com) clips a Twitch, Kick or YouTube stream while it is still live: it records from the channel link in the cloud, so nothing extra runs on your PC, and turns the moments worth posting into captioned vertical shorts for TikTok, YouTube Shorts and Reels, during the stream (a moment you clip is ready in a couple of minutes), with your facecam over the gameplay. It can post them for you, and it also takes past Twitch and Kick broadcasts.
-Free to try: 30 free minutes of shorts with no card and no watermark, or a free 1-hour trial with a card; plans from $9.99/mo. Its free [Twitch clip maker](https://easyclippers.com/tools/twitch-clip-maker) and [Kick clip maker](https://easyclippers.com/tools/kick-clip-maker) turn a clip link into a vertical clip with captions.
+[EasyClippers](https://easyclippers.com) clips a Twitch, Kick or YouTube stream while it is still live: it records from the channel link in the cloud, so nothing extra runs on your PC, and turns the moments worth posting into captioned vertical shorts for TikTok, YouTube Shorts and Reels, during the stream (a moment you clip is ready in a couple of minutes), with your facecam over the gameplay. It can post them for you, and it also takes past Twitch and Kick broadcasts. Its Film Studio edits raw footage into finished Shorts and YouTube videos.
+Free plan: 30 minutes of streaming every week with no card (720p, small watermark), or a free 1-hour trial with a card; plans from $9.99/mo. Its free [Twitch clip maker](https://easyclippers.com/tools/twitch-clip-maker) and [Kick clip maker](https://easyclippers.com/tools/kick-clip-maker) turn a clip link into a vertical clip with captions.
 
 ## cv.cm Tier List Maker
 
@@ -1094,6 +1118,22 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 ## Keguang OBS Timer
 
 [Keguang (刻光)](https://keguang-obs-timer-cn.pages.dev/) is a free Chinese-language editor that exports a countdown as a standalone HTML file for an OBS Browser Source. For short and long breaks, export two files, add each to a separate scene as a new local Browser Source, and enable “Refresh browser when scene becomes active” on both. Each timer restarts when you switch back and works offline. You can set a message to display at zero. Disclosure: I help with outreach for Keguang.
+
+## XXF M3U8 Player
+
+[XXF M3U8 Player](https://xxf.app/tools/m3u8-player/) lets streamers check an HLS feed in a browser before sharing it with viewers. Paste a public playlist URL to inspect playback and buffering, or use the built-in 180p/360p test pattern to check quality switching. Cross-origin streams need compatible CORS headers, and native HLS playback can limit manual quality selection. Free, no account required.
+
+## StreamerRankings
+
+[StreamerRankings](https://streamerrankings.com) is a free statistics and ranking site for Twitch and Kick channels. It has channel profiles with viewer stats and past streams, top lists by game and language, a channel comparison, a raid finder and a game picker. Streamers can claim their profile and add a free OBS browser source that shows their rank and vote link. Browsing needs no account. (Disclosure: I run StreamerRankings.)
+
+## VideoClipper
+
+[VideoClipper](https://videoclipper.co/) is an ad-free, watermark-free browser video clipper for cutting exact timestamp segments from YouTube (including Shorts and completed `/live/` replays), Twitch clips & public VODs, and Kick clips without downloading the full video first. Supports a `youtube.com` → `videoclipper.co` URL shortcut, works on desktop and mobile browsers, and auto-deletes private exports after 24 hours. Guests get 1 free 720p MP4 YouTube clip/day (1–60s, no signup, no watermark); optional one-time credit packs start at $4.99 (no subscription) for 1080p–4K native 60fps, cuts up to 60 minutes, MP3/Opus audio, and 9:16 vertical layouts with auto captions. (Disclosure: I built this tool.)
+
+## Audio Visualizer Online
+
+[Audio Visualizer Online](https://audiovisualizeronline.com/live-audio-visualizer) is a free, zero-signup browser-local audio visualizer powered by Web Audio API, WebGL2 shaders, and WebCodecs. Streamers can run [Live Audio Visualizer](https://audiovisualizeronline.com/live-audio-visualizer) directly from microphone or tab audio in an OBS Browser Source, or export lossless 32-bit RGBA straight-alpha MOV overlays via [Transparent Audio Visualizer](https://audiovisualizeronline.com/transparent-audio-visualizer) with no watermark or server uploads. (Disclosure: I am the creator of Audio Visualizer Online.)
 
 ## PepeHost
 

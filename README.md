@@ -486,9 +486,13 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 ## StageDeck
 
-[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is a free, [open source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. Load every deck of the show into a 32-slot grid, give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO. Clean fullscreen slides go to the projector or capture card, and nothing reaches the audience by accident. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
+[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is an [open-source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. StageDeck Free supports up to 3 presentations per event. StageDeck Pro supports up to 32 for a one-time payment of $19.95. Give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO to show the selected presentation. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
 
 [![](https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/stagedeck-hero.png)](https://srdjankotarlic.github.io/stagedeck/)
+
+## PrompterDeck
+
+[PrompterDeck](https://srdjankotarlic.github.io/prompterdeck/) is a desktop teleprompter for Windows and Mac. In PrompterDeck Free, paste one script, adjust text size and scrolling speed, and pause or resume without a time limit. PrompterDeck Pro ($19.95 once) adds voice following, PowerPoint speaker notes, a mirrored display for teleprompter glass, an OBS dock and phone control. Voice following runs locally after the initial model download and works best on Apple silicon or a recent graphics card. The [source code](https://github.com/srdjankotarlic/prompterdeck) is MIT-licensed. (Disclosure: submitted by the developer.)
 
 ## Sekans
 

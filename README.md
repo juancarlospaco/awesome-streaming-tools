@@ -218,6 +218,10 @@ Anything you need for a few dollars
 
 # Desktop Apps
 
+## vMix
+
+[vMix](https://www.vmix.com/) is live video production and streaming software for Windows with multi-camera mixing, titles, and recording.
+
 ## Meld Studio
 
 [Meld Studio](https://meldstudio.co/) is a free live streaming and recording app for macOS and Windows, with a modern interface, multistreaming to Twitch, YouTube and other platforms, and vertical streaming for TikTok and YouTube Shorts.

@@ -1087,6 +1087,10 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 
 [Keguang (刻光)](https://keguang-obs-timer-cn.pages.dev/) is a free Chinese-language editor that exports a countdown as a standalone HTML file for an OBS Browser Source. For short and long breaks, export two files, add each to a separate scene as a new local Browser Source, and enable “Refresh browser when scene becomes active” on both. Each timer restarts when you switch back and works offline. You can set a message to display at zero. Disclosure: I help with outreach for Keguang.
 
+## XXF M3U8 Player
+
+[XXF M3U8 Player](https://xxf.app/tools/m3u8-player/) lets streamers check an HLS feed in a browser before sharing it with viewers. Paste a public playlist URL to inspect playback and buffering, or use the built-in 180p/360p test pattern to check quality switching. Cross-origin streams need compatible CORS headers, and native HLS playback can limit manual quality selection. Free, no account required.
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

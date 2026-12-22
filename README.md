@@ -218,6 +218,10 @@ Anything you need for a few dollars
 
 # Desktop Apps
 
+## Meld Studio
+
+[Meld Studio](https://meldstudio.co/) is a free live streaming and recording app for macOS and Windows, with a modern interface, multistreaming to Twitch, YouTube and other platforms, and vertical streaming for TikTok and YouTube Shorts.
+
 ## NerdyTeK Music
 
 [NerdyTeK Music](https://github.com/NerdyTeK/NerdyTeK-Music) is a free Windows app for streamers who play music on stream. A small now-playing bar sits on top of your game, so when chat asks "what song is this?" you can see it right away, and you can skip a song or turn the music down without alt-tabbing out of the game. It works with Apple Music, Spotify and other players that show up in Windows' media controls, plus VLC, and it has a full-screen visualizer that moves with the music. Windows 10/11, no installer, no account; the only internet call is an optional album-cover lookup that can be switched off. Made with AI help.
@@ -486,9 +490,13 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 ## StageDeck
 
-[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is a free, [open source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. Load every deck of the show into a 32-slot grid, give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO. Clean fullscreen slides go to the projector or capture card, and nothing reaches the audience by accident. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
+[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is an [open-source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. StageDeck Free supports up to 3 presentations per event. StageDeck Pro supports up to 32 for a one-time payment of $19.95. Give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO to show the selected presentation. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
 
 [![](https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/stagedeck-hero.png)](https://srdjankotarlic.github.io/stagedeck/)
+
+## PrompterDeck
+
+[PrompterDeck](https://srdjankotarlic.github.io/prompterdeck/) is a desktop teleprompter for Windows and Mac. In PrompterDeck Free, paste one script, adjust text size and scrolling speed, and pause or resume without a time limit. PrompterDeck Pro ($19.95 once) adds voice following, PowerPoint speaker notes, a mirrored display for teleprompter glass, an OBS dock and phone control. Voice following runs locally after the initial model download and works best on Apple silicon or a recent graphics card. The [source code](https://github.com/srdjankotarlic/prompterdeck) is MIT-licensed. (Disclosure: submitted by the developer.)
 
 ## Sekans
 
@@ -560,6 +568,10 @@ One link adds it to OBS as a Browser Source that talks when you talk and blinks 
 
 [Emote Resizer](https://emoteresize.com) is a free, fully client-side tool that resizes one image into every Twitch, Discord, 7TV/BTTV/FFZ, and Slack emote/badge/sticker size.
 Handles PNG and animated GIF, batch processing, and automatic compression. Nothing is uploaded — everything runs in your browser.
+
+## GifSizer
+
+[GifSizer](https://gifsizer.com/twitch-emote-resizer) is a free, browser-only GIF compressor and emote/badge/banner resizer for Twitch (112/56/28 px emotes under 1 MB, 72/36/18 px sub badges), Kick, BTTV, Discord, and Telegram video stickers. Powered by Gifsicle compiled to WebAssembly, it compresses animations to exact KB/MB caps locally with zero uploads, no ads, no watermarks, and no sign-up. (Disclosure: I built this tool.)
 
 ## TinyTools Background Remover
 
@@ -780,6 +792,12 @@ Drop the URL into an OBS "Browser Source" and it visualizes your stream's audio.
 Includes customizable scenes and savable presets.
 
 
+## SoundFlick
+
+[SoundFlick](https://soundflick.com/) is a free browser-local audio visualizer and synced lyric video studio.
+Exports 16:9, 9:16, and 1:1 1080p MP4s directly in the browser with zero server uploads and no signup required.
+
+
 ## VoiceNotebook
 
 [VoiceNotebook](https://voicenotebook.com) can save transcriptions of your streams in real time automatically for free,
@@ -955,10 +973,15 @@ Free plan to try it: process, edit and preview clips, and the first export is fr
 [GetYouTubeTranscript](https://getyoutubetranscript.com/) pulls the captions of a YouTube video or past livestream as text with timestamps, and exports TXT, SRT or VTT files, which helps when writing show notes, picking clip moments or re-uploading a VOD with subtitles. It can also translate the transcript and summarize the stream with AI.
 Visitors can fetch a few transcripts a day without signing up; new accounts get 100 one-time free credits, paid plans from $5/mo.
 
+## TranscriptFetch
+
+[TranscriptFetch](https://transcriptfetch.com) gets the transcript of a YouTube video or past livestream with timestamps, and does the same for TikTok and Instagram videos. When a video has no captions it transcribes the audio. It is an API with a hosted MCP server for AI assistants, which helps when writing show notes or finding clip moments in a VOD.
+New accounts get 50 free credits with no card, failed requests cost nothing, and paid plans start at $5/mo. (Disclosure: I work on TranscriptFetch.)
+
 ## EasyClippers
 
-[EasyClippers](https://easyclippers.com) clips a Twitch, Kick or YouTube stream while it is still live: it records from the channel link in the cloud, so nothing extra runs on your PC, and turns the moments worth posting into captioned vertical shorts for TikTok, YouTube Shorts and Reels, during the stream (a moment you clip is ready in a couple of minutes), with your facecam over the gameplay. It can post them for you, and it also takes past Twitch and Kick broadcasts.
-Free to try: 30 free minutes of shorts with no card and no watermark, or a free 1-hour trial with a card; plans from $9.99/mo. Its free [Twitch clip maker](https://easyclippers.com/tools/twitch-clip-maker) and [Kick clip maker](https://easyclippers.com/tools/kick-clip-maker) turn a clip link into a vertical clip with captions.
+[EasyClippers](https://easyclippers.com) clips a Twitch, Kick or YouTube stream while it is still live: it records from the channel link in the cloud, so nothing extra runs on your PC, and turns the moments worth posting into captioned vertical shorts for TikTok, YouTube Shorts and Reels, during the stream (a moment you clip is ready in a couple of minutes), with your facecam over the gameplay. It can post them for you, and it also takes past Twitch and Kick broadcasts. Its Film Studio edits raw footage into finished Shorts and YouTube videos.
+Free plan: 30 minutes of streaming every week with no card (720p, small watermark), or a free 1-hour trial with a card; plans from $9.99/mo. Its free [Twitch clip maker](https://easyclippers.com/tools/twitch-clip-maker) and [Kick clip maker](https://easyclippers.com/tools/kick-clip-maker) turn a clip link into a vertical clip with captions.
 
 ## cv.cm Tier List Maker
 
@@ -1090,6 +1113,31 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 ## VideoClipper
 
 [VideoClipper](https://videoclipper.co/) is an ad-free, watermark-free browser video clipper for cutting exact timestamp segments from YouTube (including Shorts and completed `/live/` replays), Twitch clips & public VODs, and Kick clips without downloading the full video first. Supports a `youtube.com` → `videoclipper.co` URL shortcut, works on desktop and mobile browsers, and auto-deletes private exports after 24 hours. Guests get 1 free 720p MP4 YouTube clip/day (1–60s, no signup, no watermark); optional one-time credit packs start at $4.99 (no subscription) for 1080p–4K native 60fps, cuts up to 60 minutes, MP3/Opus audio, and 9:16 vertical layouts with auto captions. (Disclosure: I built this tool.)
+
+## Audio Visualizer Online
+
+[Audio Visualizer Online](https://audiovisualizeronline.com/live-audio-visualizer) is a free, zero-signup browser-local audio visualizer powered by Web Audio API, WebGL2 shaders, and WebCodecs. Streamers can run [Live Audio Visualizer](https://audiovisualizeronline.com/live-audio-visualizer) directly from microphone or tab audio in an OBS Browser Source, or export lossless 32-bit RGBA straight-alpha MOV overlays via [Transparent Audio Visualizer](https://audiovisualizeronline.com/transparent-audio-visualizer) with no watermark or server uploads. (Disclosure: I am the creator of Audio Visualizer Online.)
+
+## PepeHost
+
+[PepeHost](https://pepehost.eu/en/) is Minecraft server hosting in Europe, with servers in Germany and Poland, for streamers who want their own server to play on with their Twitch, YouTube or Kick community. It runs on a Pterodactyl web panel with console, file manager, a plugin installer, and extra ports for plugins such as voice chat or a web map. There is a 7-day free test server, and plans start at €0.99 per week. Code PEPEHOST10 adds 10% extra balance to top-ups. Paid, closed source. (Disclosure: I run PepeHost.)
+
+## Dusk Countdown
+
+[Dusk](https://ahmetyxx.github.io/dusk-timer-obs/) makes a local HTML countdown for OBS in English or Turkish. Pick a start time and load the same file in a portrait and a landscape scene. Both reach zero together, even if one source reloads mid-countdown. You can also restart a fixed duration on every scene entry, show your own ending message, or use a transparent background over gameplay.
+
+## TikTok Diamonds Calculator
+
+[TikTok Diamonds Calculator](https://tik.tools/tiktok-diamonds-calculator) converts TikTok LIVE diamonds to USD and back while you type, so you can see what a gift cost the viewer and roughly what it pays you as the streamer. Amounts are estimates before taxes and any agency share. Free, works in the browser, no sign-up.
+The same team keeps an open [TikTok gift list](https://github.com/tiktool/tiktok-gift-list) (MIT, JSON and CSV) with coin prices for common gifts and the coins needed for gifter levels 1 to 50, handy for goals and alert thresholds in OBS overlays. (Disclosure: submitted by the TikTools team, the rest of the site also has paid plans.)
+
+## Caught
+
+[Caught](https://caught.studio) clips Twitch, Kick and YouTube streams while they are live, for clippers and streamers. You add a channel once; when it goes live Caught watches chat, and when chat spikes an AI editor judges the moment, cuts it to a vertical 9:16 clip with captions and a hook, and sends it to your phone, about 80 seconds later on median. Each moment is cut five ways so two clippers on the same streamer don't post the same video, and it shows which streamers run paid clipping campaigns. Free plan: one clip every day with no watermark and no card; paid plans from $9.99 a month. (Disclosure: I made Caught.)
+
+## aiclip
+
+[aiclip](https://clippingaifree.com/) turns long Twitch VODs, podcasts, and YouTube streams into 9:16 Shorts, Reels, and TikTok clips locally in the browser. Zero video uploads, no login, no ads, and no watermarks. Features local audio-peak and scene-cut markers, drag-to-reframe canvas, hook caption overlays, and copy-ready FFmpeg batch commands for multi-hour streams.
 
 # Twitch Extensions
 

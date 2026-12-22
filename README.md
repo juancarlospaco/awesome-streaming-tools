@@ -486,9 +486,13 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 ## StageDeck
 
-[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is a free, [open source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. Load every deck of the show into a 32-slot grid, give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO. Clean fullscreen slides go to the projector or capture card, and nothing reaches the audience by accident. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
+[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is an [open-source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. StageDeck Free supports up to 3 presentations per event. StageDeck Pro supports up to 32 for a one-time payment of $19.95. Give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO to show the selected presentation. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
 
 [![](https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/stagedeck-hero.png)](https://srdjankotarlic.github.io/stagedeck/)
+
+## PrompterDeck
+
+[PrompterDeck](https://srdjankotarlic.github.io/prompterdeck/) is a desktop teleprompter for Windows and Mac. In PrompterDeck Free, paste one script, adjust text size and scrolling speed, and pause or resume without a time limit. PrompterDeck Pro ($19.95 once) adds voice following, PowerPoint speaker notes, a mirrored display for teleprompter glass, an OBS dock and phone control. Voice following runs locally after the initial model download and works best on Apple silicon or a recent graphics card. The [source code](https://github.com/srdjankotarlic/prompterdeck) is MIT-licensed. (Disclosure: submitted by the developer.)
 
 ## Sekans
 
@@ -1090,6 +1094,31 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 ## Keguang OBS Timer
 
 [Keguang (刻光)](https://keguang-obs-timer-cn.pages.dev/) is a free Chinese-language editor that exports a countdown as a standalone HTML file for an OBS Browser Source. For short and long breaks, export two files, add each to a separate scene as a new local Browser Source, and enable “Refresh browser when scene becomes active” on both. Each timer restarts when you switch back and works offline. You can set a message to display at zero. Disclosure: I help with outreach for Keguang.
+
+## Audio Visualizer Online
+
+[Audio Visualizer Online](https://audiovisualizeronline.com/live-audio-visualizer) is a free, zero-signup browser-local audio visualizer powered by Web Audio API, WebGL2 shaders, and WebCodecs. Streamers can run [Live Audio Visualizer](https://audiovisualizeronline.com/live-audio-visualizer) directly from microphone or tab audio in an OBS Browser Source, or export lossless 32-bit RGBA straight-alpha MOV overlays via [Transparent Audio Visualizer](https://audiovisualizeronline.com/transparent-audio-visualizer) with no watermark or server uploads. (Disclosure: I am the creator of Audio Visualizer Online.)
+
+## PepeHost
+
+[PepeHost](https://pepehost.eu/en/) is Minecraft server hosting in Europe, with servers in Germany and Poland, for streamers who want their own server to play on with their Twitch, YouTube or Kick community. It runs on a Pterodactyl web panel with console, file manager, a plugin installer, and extra ports for plugins such as voice chat or a web map. There is a 7-day free test server, and plans start at €0.99 per week. Code PEPEHOST10 adds 10% extra balance to top-ups. Paid, closed source. (Disclosure: I run PepeHost.)
+
+## Dusk Countdown
+
+[Dusk](https://ahmetyxx.github.io/dusk-timer-obs/) makes a local HTML countdown for OBS in English or Turkish. Pick a start time and load the same file in a portrait and a landscape scene. Both reach zero together, even if one source reloads mid-countdown. You can also restart a fixed duration on every scene entry, show your own ending message, or use a transparent background over gameplay.
+
+## TikTok Diamonds Calculator
+
+[TikTok Diamonds Calculator](https://tik.tools/tiktok-diamonds-calculator) converts TikTok LIVE diamonds to USD and back while you type, so you can see what a gift cost the viewer and roughly what it pays you as the streamer. Amounts are estimates before taxes and any agency share. Free, works in the browser, no sign-up.
+The same team keeps an open [TikTok gift list](https://github.com/tiktool/tiktok-gift-list) (MIT, JSON and CSV) with coin prices for common gifts and the coins needed for gifter levels 1 to 50, handy for goals and alert thresholds in OBS overlays. (Disclosure: submitted by the TikTools team, the rest of the site also has paid plans.)
+
+## Caught
+
+[Caught](https://caught.studio) clips Twitch, Kick and YouTube streams while they are live, for clippers and streamers. You add a channel once; when it goes live Caught watches chat, and when chat spikes an AI editor judges the moment, cuts it to a vertical 9:16 clip with captions and a hook, and sends it to your phone, about 80 seconds later on median. Each moment is cut five ways so two clippers on the same streamer don't post the same video, and it shows which streamers run paid clipping campaigns. Free plan: one clip every day with no watermark and no card; paid plans from $9.99 a month. (Disclosure: I made Caught.)
+
+## aiclip
+
+[aiclip](https://clippingaifree.com/) turns long Twitch VODs, podcasts, and YouTube streams into 9:16 Shorts, Reels, and TikTok clips locally in the browser. Zero video uploads, no login, no ads, and no watermarks. Features local audio-peak and scene-cut markers, drag-to-reframe canvas, hook caption overlays, and copy-ready FFmpeg batch commands for multi-hour streams.
 
 # Twitch Extensions
 

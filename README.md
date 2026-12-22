@@ -565,6 +565,10 @@ One link adds it to OBS as a Browser Source that talks when you talk and blinks 
 [Emote Resizer](https://emoteresize.com) is a free, fully client-side tool that resizes one image into every Twitch, Discord, 7TV/BTTV/FFZ, and Slack emote/badge/sticker size.
 Handles PNG and animated GIF, batch processing, and automatic compression. Nothing is uploaded — everything runs in your browser.
 
+## GifSizer
+
+[GifSizer](https://gifsizer.com/twitch-emote-resizer) is a free, browser-only GIF compressor and emote/badge/banner resizer for Twitch (112/56/28 px emotes under 1 MB, 72/36/18 px sub badges), Kick, BTTV, Discord, and Telegram video stickers. Powered by Gifsicle compiled to WebAssembly, it compresses animations to exact KB/MB caps locally with zero uploads, no ads, no watermarks, and no sign-up. (Disclosure: I built this tool.)
+
 ## TinyTools Background Remover
 
 [TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover) is a free, fully client-side tool that cuts the background from one photo at a time and exports a transparent PNG. Nothing is uploaded — everything runs in your browser with no sign-up. (Disclosure: I built this tool.) It pairs with Emote Resizer above: cut the face or symbol here first, then resize it into every Twitch and Discord emote size there.

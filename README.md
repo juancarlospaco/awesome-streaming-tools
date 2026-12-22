@@ -486,9 +486,13 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 ## StageDeck
 
-[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is a free, [open source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. Load every deck of the show into a 32-slot grid, give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO. Clean fullscreen slides go to the projector or capture card, and nothing reaches the audience by accident. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
+[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is an [open-source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. StageDeck Free supports up to 3 presentations per event. StageDeck Pro supports up to 32 for a one-time payment of $19.95. Give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO to show the selected presentation. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
 
 [![](https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/stagedeck-hero.png)](https://srdjankotarlic.github.io/stagedeck/)
+
+## PrompterDeck
+
+[PrompterDeck](https://srdjankotarlic.github.io/prompterdeck/) is a desktop teleprompter for Windows and Mac. In PrompterDeck Free, paste one script, adjust text size and scrolling speed, and pause or resume without a time limit. PrompterDeck Pro ($19.95 once) adds voice following, PowerPoint speaker notes, a mirrored display for teleprompter glass, an OBS dock and phone control. Voice following runs locally after the initial model download and works best on Apple silicon or a recent graphics card. The [source code](https://github.com/srdjankotarlic/prompterdeck) is MIT-licensed. (Disclosure: submitted by the developer.)
 
 ## Sekans
 
@@ -1090,6 +1094,10 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 ## Caught
 
 [Caught](https://caught.studio) clips Twitch, Kick and YouTube streams while they are live, for clippers and streamers. You add a channel once; when it goes live Caught watches chat, and when chat spikes an AI editor judges the moment, cuts it to a vertical 9:16 clip with captions and a hook, and sends it to your phone, about 80 seconds later on median. Each moment is cut five ways so two clippers on the same streamer don't post the same video, and it shows which streamers run paid clipping campaigns. Free plan: one clip every day with no watermark and no card; paid plans from $9.99 a month. (Disclosure: I made Caught.)
+
+## aiclip
+
+[aiclip](https://clippingaifree.com/) turns long Twitch VODs, podcasts, and YouTube streams into 9:16 Shorts, Reels, and TikTok clips locally in the browser. Zero video uploads, no login, no ads, and no watermarks. Features local audio-peak and scene-cut markers, drag-to-reframe canvas, hook caption overlays, and copy-ready FFmpeg batch commands for multi-hour streams.
 
 # Twitch Extensions
 

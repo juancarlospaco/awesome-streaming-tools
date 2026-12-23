@@ -554,12 +554,12 @@ is a lot more lightweigth than the official app and the features are almost the 
 
 [Streamable](https://streamable.run/?utm_source=github&utm_medium=awesome-list&utm_campaign=juancarlospaco-awesome-streaming-tools) is cloud-hosted OBS that you control from a browser. Send your phone or backpack feed to it, switch scenes remotely, and keep the stream up through signal drops with stream drop protection. It streams to Twitch, Kick and other RTMP destinations. Paid plans from $39/mo.
 
-## YAMS Studio
+## YAMS Server
 
-[YAMS Studio](https://yams.zhuwenq.cc/en/#studio) is a browser console for checking a stream before going live.
-Run [YAMS Server](https://github.com/Leonezz/media-server) locally, then set the custom server in OBS to `rtmp://127.0.0.1:1935/live` and the stream key to `demo`.
-Open `live/demo` in Studio to compare HTTP-FLV and fragmented MP4 playback side by side.
-If a player stalls, compare its bitrate and frame rate with the incoming feed on the same timeline.
+[YAMS Server](https://yams.zhuwenq.cc/en/#server) lets you test an OBS broadcast on your computer before going live.
+[Start the server](https://github.com/Leonezz/media-server#yams-server) with its sample configuration, then set the custom server in OBS to `rtmp://127.0.0.1:1935/live` and the stream key to `demo`.
+On the same computer, connect [Studio](https://yams.zhuwenq.cc/en/#studio), the server’s optional browser console, to `http://127.0.0.1:8000`.
+Open `live/demo` to compare HTTP-FLV and fragmented MP4 playback side by side and check each player’s bitrate and frame rate against the incoming feed.
 
 ## Olicast
 

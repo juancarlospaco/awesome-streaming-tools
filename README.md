@@ -1167,6 +1167,12 @@ The same team keeps an open [TikTok gift list](https://github.com/tiktool/tiktok
 
 [aiclip](https://clippingaifree.com/) turns long Twitch VODs, podcasts, and YouTube streams into 9:16 Shorts, Reels, and TikTok clips locally in the browser. Zero video uploads, no login, no ads, and no watermarks. Features local audio-peak and scene-cut markers, drag-to-reframe canvas, hook caption overlays, and copy-ready FFmpeg batch commands for multi-hour streams.
 
+
+## PNGTuber Software
+
+[PNGTuber Software](https://pngtubersoftware.com/) is a free browser-based mic-reactive PNGTuber studio: upload 1 to 4 character PNGs for 4-state blinking and talking, switch expressions with `1`–`9` hotkeys, and tune 2.5D bounce or speaking glow locally via WebAudio with no webcam or sign-up.
+One link adds a transparent avatar to OBS as a Browser Source via BroadcastChannel (no green-screen chroma key), or records transparent 1080p60 VP9 WebM clips directly in Chromium browsers. Optional AI character and 2.5D rig generation uses paid credit packs from $6.99. (Disclosure: I built this tool.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

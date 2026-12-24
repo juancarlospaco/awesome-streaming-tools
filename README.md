@@ -518,6 +518,9 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [Octocast Studio](https://octocaststudio.com/) is a streaming and recording app for Windows 10/11. It can put a PS5 on stream without a capture card (over your home network, with a spare Twitch account and one setting changed on the console), captures PC games, screens and cameras, and sends to Twitch, YouTube, Kick and TikTok from your own PC, so each destination uses your upload bandwidth. Scenes can be imported from OBS Studio. Closed source, freemium: the free plan needs no account and streams to two platforms at once up to 1080p, with a three-second end card and no watermark.
 
+## myPresenter
+
+[myPresenter](https://github.com/blackshrub/myPresenter) is free, open-source (GPL-3.0) presentation software for Windows and macOS, made for streaming church services. It sends song lyrics, Bible verses and lower thirds to OBS Studio or vMix over NDI with a transparent background, while the room and the stage get their own screens. Speakers move their own slides from a phone. [The OBS and vMix setup](https://mypresenter.gkbj.org/guide/lyrics-in-obs-and-vmix/).
 
 # Mobile Apps
 

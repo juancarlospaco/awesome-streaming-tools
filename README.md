@@ -519,6 +519,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 [Octocast Studio](https://octocaststudio.com/) is a streaming and recording app for Windows 10/11. It can put a PS5 on stream without a capture card (over your home network, with a spare Twitch account and one setting changed on the console), captures PC games, screens and cameras, and sends to Twitch, YouTube, Kick and TikTok from your own PC, so each destination uses your upload bandwidth. Scenes can be imported from OBS Studio. Closed source, freemium: the free plan needs no account and streams to two platforms at once up to 1080p, with a three-second end card and no watermark.
 
 
+## Stream Deck Mega Pack
+
+[Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack) is a set of Elgato Stream Deck plugins and icon packs for OBS Studio, vMix, Resolume and DaVinci Resolve on Windows and macOS. The [free versions](https://github.com/srdjankotarlic/stream-deck-mega-pack/releases/latest) give you 20 keys per plugin or icon pack: switch preview and program scenes, start streaming and recording, mute audio and save replays in OBS. The full pack is $6 once. Closed source, early access. (Disclosure: submitted by the developer.)
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

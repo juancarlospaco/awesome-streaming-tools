@@ -757,6 +757,13 @@ when you stream on a fixed constant schedule eventually people will start asking
 this is the only service we can find that do not take a big chunk of your donation,
 with this service 100% of the money goes to you, as far as we know it works internationally.
 
+## Prosper Social
+
+[Prosper Social](https://prosper-social.com) is a web platform for creators where viewers send a tip and a message from a link or a QR code, without creating an account.
+Add one URL as a Browser Source in OBS Studio, Streamlabs or Twitch Studio (1280 x 720, transparent background) and each tip plays an on-screen alert, with a banner that shows your tip link.
+The same account also publishes articles, newsletters and podcasts, with paid subscriptions.
+Free to use, with an 8% commission on creator revenue plus payment processing fees. Closed source, interface in French, alerts show the Prosper Social logo.
+
 ## OpenSelery
 
 [OpenSelery](https://github.com/protontypes/openselery#continuous-and-transparent-developer-payout) is a decentralized framework for a free and transparent salary distribution in free software.

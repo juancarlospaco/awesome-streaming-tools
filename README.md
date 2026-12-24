@@ -212,6 +212,10 @@ The streamer chooses what each teammate can edit. The free plan includes one ove
 
 [aq studio](https://aq.chat/) turns plain-English prompts or reference images into custom stream overlays, animated alerts and chat widgets. Add a scene to OBS, Streamlabs or Meld as a browser source. Design changes appear without replacing the link. The free plan includes 300 AI credits per month and two weeks of live use. After that, live use starts at $15/month.
 
+## Watchflank
+
+[Watchflank](https://watchflank.com/pc) is a free VALORANT tracker and overlay for Windows 10/11 with a rank widget for OBS Studio, no Overwolf needed. Turn the widget on in Settings, copy its local URL into a Browser Source, and it shows your rank, RR, session record and win streak in one of five styles. The page is served from your own PC. Post-match 2D tactical replay and AI Coach are in the same app, with 3 free Coach reviews included.
+
 # Fiver Twitch Store
 
 Anything you need for a few dollars

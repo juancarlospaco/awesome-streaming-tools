@@ -955,6 +955,13 @@ Free, no sign-up, no ads, runs in the browser and nothing is recorded or uploade
 [EmoteSize](https://emotesize.com/twitch-emote-resizer) is a free browser tool that resizes images and GIFs to Twitch, Discord, Kick and Slack emote sizes.
 Files are processed on your device and never uploaded, and each size guide cites the official help page with the date it was read.
 
+## Image Format Converter
+
+[Image Format Converter](https://image-format-converter.com/webp-to-png/) turns a WebP image into a PNG with its transparency kept, or a PNG into WebP or JPEG.
+It helps when an emote, badge or overlay graphic arrives as WebP and the upload form asks for a PNG.
+The image is converted in the browser and is not uploaded. It takes one still image at a time, up to 20 MB, and refuses animated WebP. Free, no account and no watermark.
+
+
 ## Animated Emote Maker
 
 [Animated Emote Maker](https://animatedemotemaker.com) turns one picture, or a character it designs with you, into a matching set of animated Twitch and Discord emotes, plus sub badges, PNGTuber states and channel panels in the same style.

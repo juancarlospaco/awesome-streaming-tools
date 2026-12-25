@@ -506,6 +506,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [PrompterDeck](https://srdjankotarlic.github.io/prompterdeck/) is a desktop teleprompter for Windows and Mac. In PrompterDeck Free, paste one script, adjust text size and scrolling speed, and pause or resume without a time limit. PrompterDeck Pro ($19.95 once) adds voice following, PowerPoint speaker notes, a mirrored display for teleprompter glass, an OBS dock and phone control. Voice following runs locally after the initial model download and works best on Apple silicon or a recent graphics card. The [source code](https://github.com/srdjankotarlic/prompterdeck) is MIT-licensed. (Disclosure: submitted by the developer.)
 
+## Kyuva
+
+[Kyuva](https://kikuai.dev/apps/kyuva/) is a free, [open-source](https://github.com/kiku-jw/kyuva) teleprompter for macOS 13 or later. For a one-minute stream intro, put the script beside the webcam and set the target time to 60 seconds. A centered cue marks the line to read, and you can dim stage directions in brackets. The prompt is a normal Mac window, so check the capture preview before going live. (Submitted by the Kyuva team.)
+
 ## Sekans
 
 [Sekans](https://sekansmedia.com) is a Windows video editor for turning long stream recordings into finished videos. Drop in a 2-4 hour VOD and it cuts the dead air and silent parts automatically, generates captions, suggests a title, description and chapters, and keeps every cut editable on a normal multi-track timeline. A gaming preset protects quiet but active moments, and it can pick up OBS recordings as soon as you stop recording. The free version exports without a watermark; some extra tools are paid.

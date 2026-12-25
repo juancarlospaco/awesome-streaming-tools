@@ -1163,6 +1163,10 @@ The same team keeps an open [TikTok gift list](https://github.com/tiktool/tiktok
 
 [Caught](https://caught.studio) clips Twitch, Kick and YouTube streams while they are live, for clippers and streamers. You add a channel once; when it goes live Caught watches chat, and when chat spikes an AI editor judges the moment, cuts it to a vertical 9:16 clip with captions and a hook, and sends it to your phone, about 80 seconds later on median. Each moment is cut five ways so two clippers on the same streamer don't post the same video, and it shows which streamers run paid clipping campaigns. Free plan: one clip every day with no watermark and no card; paid plans from $9.99 a month. (Disclosure: I made Caught.)
 
+## surstreaming
+
+[surstreaming](https://surstreaming.live) reads your TikTok LIVE, Twitch and Kick chat aloud in your browser, with nothing to install. Speech is generated on your own device in 31 languages, and each viewer can have their own voice. It also has overlays and widgets for OBS and TikTok LIVE Studio. Free for 3 hours a week, then €1.99 a month. (Disclosure: submitted by the maker.)
+
 ## aiclip
 
 [aiclip](https://clippingaifree.com/) turns long Twitch VODs, podcasts, and YouTube streams into 9:16 Shorts, Reels, and TikTok clips locally in the browser. Zero video uploads, no login, no ads, and no watermarks. Features local audio-peak and scene-cut markers, drag-to-reframe canvas, hook caption overlays, and copy-ready FFmpeg batch commands for multi-hour streams.

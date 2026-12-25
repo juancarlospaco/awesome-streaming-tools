@@ -155,6 +155,11 @@ Its chat, featured message, viewer counter and alert widgets are OBS Browser Sou
 [ControllerOverlay](https://controlleroverlay.com) shows your PS5, PS4 or Xbox controller on stream: every button, trigger and stick lights up as you press it. It is one Browser Source link at 800x600 with a transparent background, and the link stays the same when you change the design.
 The stock pads are free with an account and show the site's name under the pad; a one-time $14.99 removes it and adds 39 skins. It also has a free [gamepad tester](https://controlleroverlay.com/gamepad-tester) (buttons, stick drift, vibration) that needs no account.
 
+## Padcraft
+
+[Padcraft](https://padcraft.shop) shows your PS5, PS4 or Xbox controller on stream as an OBS Browser Source with a transparent background, and follows every button, trigger and stick.
+Three realistic controllers are free with an account. A browser editor lets you change the shell and button colors, add text and place your own images; designs are paid once per overlay link, from $9.99. The [gamepad tester](https://padcraft.shop/gamepad-tester) is free.
+
 ## Neon Stream Overlay
 
 [Neon Stream Overlay](https://github.com/berkantshn/neon-stream-overlay) is a free, open-source (MIT) neon chat box for an OBS Browser Source. For Twitch it reads public chat directly, with no backend, account or login; Kick chat is optional and runs through Kick's official webhooks and a small bridge you deploy to your own free Cloudflare account.

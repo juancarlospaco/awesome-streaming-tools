@@ -554,6 +554,12 @@ is a lot more lightweigth than the official app and the features are almost the 
 
 [Streamable](https://streamable.run/?utm_source=github&utm_medium=awesome-list&utm_campaign=juancarlospaco-awesome-streaming-tools) is cloud-hosted OBS that you control from a browser. Send your phone or backpack feed to it, switch scenes remotely, and keep the stream up through signal drops with stream drop protection. It streams to Twitch, Kick and other RTMP destinations. Paid plans from $39/mo.
 
+## Chroma Audio Browser DSP Bench
+
+[Chroma Audio Browser DSP Bench](https://chroma-cdn.chromaaudio.workers.dev/demo) lets streamers drop a local mic test or stream audio WAV/MP3 recording into the browser to audition studio EQ, compression, vocal processing, and stereo widening with instant dry/wet A/B comparison. Audio runs 100% locally via WebAudio with zero file upload and zero sign-up.
+
+For live OBS Studio audio chains, Chroma Audio also offers permanently free 64-bit Windows VST2 plugins ([ChromaWidener and ChromaTransientShaper](https://haidood.github.io/chroma-release/free-vst-plugins/)) that load directly inside OBS Studio's built-in VST 2.x audio filter, alongside a paid studio plugin suite with 14-day trials (including ChromaVoice with a 5ms live vocal mode). (Disclosure: maintained by @haidood.)
+
 ## YAMS Studio
 
 [YAMS Studio](https://yams.zhuwenq.cc/en/#studio) is a browser console for checking a stream before going live.

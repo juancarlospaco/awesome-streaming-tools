@@ -1134,6 +1134,10 @@ The same site has an [Animated Emote Maker](https://doodraw.com/animated-emote-m
 
 [XXF M3U8 Player](https://xxf.app/tools/m3u8-player/) lets streamers check an HLS feed in a browser before sharing it with viewers. Paste a public playlist URL to inspect playback and buffering, or use the built-in 180p/360p test pattern to check quality switching. Cross-origin streams need compatible CORS headers, and native HLS playback can limit manual quality selection. Free, no account required.
 
+## HLS vs. DASH
+
+[HLS vs. DASH](https://arcmira.com/speech-glossary/captions/hls-vs-dash) is an interactive browser explainer for comparing HTTP Live Streaming and MPEG-DASH manifests, segments, codecs, and adaptive bitrate behavior.
+
 ## StreamerRankings
 
 [StreamerRankings](https://streamerrankings.com) is a free statistics and ranking site for Twitch and Kick channels. It has channel profiles with viewer stats and past streams, top lists by game and language, a channel comparison, a raid finder and a game picker. Streamers can claim their profile and add a free OBS browser source that shows their rank and vote link. Browsing needs no account. (Disclosure: I run StreamerRankings.)

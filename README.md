@@ -140,6 +140,10 @@ The clip overlay and the wheel work for any Twitch channel. The timer, chat over
 
 [Crypto Jar](https://github.com/kraiwen23/crypto-jar) is a free, open-source (MIT) crypto donation page and OBS goal widget with no account and no custody. Enter a title, a goal and your USDT (TRC20 / TON), TON or Bitcoin addresses to get a shareable jar page (progress bar, QR codes, latest donations) and a Browser Source goal bar (600×160) that shows an alert on each new donation. Totals are read from public block explorers, all jar data lives in the URL, and donations go wallet-to-wallet with no platform fee. [Web app](https://kripto-banka.pages.dev/en/) in English, Ukrainian and Russian.
 
+## Nano Stream Tip
+
+[Nano Stream Tip](https://github.com/jnki/nano-stream-tip) is a small self-hosted Node.js server that lets viewers tip a Twitch or YouTube streamer in Nano (XNO), a feeless cryptocurrency. The tip page creates an invoice through [NanoPay.me](https://nanopay.me), and once the payment's webhook arrives the server triggers a [Streamer.bot](https://streamer.bot) action that shows the alert (name, amount in XNO and USD, message) on stream. Tips go to the streamer's own Nano address set in the `.env` file.
+
 ## Oxygen Donuts
 
 [Oxygen Donuts](https://oxygendonuts.com/en) is a hosted donation page with a full set of OBS Browser Sources for Twitch, Kick and YouTube streamers: alerts, text-to-speech, meme donations and a donation goal, plus a `!donate` chat bot for Twitch and Kick, with nothing to host yourself. Viewers pay in crypto: USDT, USDC, BNB or ETH on BNB Chain and Base, USDT on TRON, or USDT and TON through @CryptoBot in Telegram. They need no wallet of their own and can pay by QR from an exchange app; there is no card payment. On BNB Chain and Base the money goes to the streamer's own wallet in the same transaction through a public smart contract.
@@ -518,6 +522,14 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [Octocast Studio](https://octocaststudio.com/) is a streaming and recording app for Windows 10/11. It can put a PS5 on stream without a capture card (over your home network, with a spare Twitch account and one setting changed on the console), captures PC games, screens and cameras, and sends to Twitch, YouTube, Kick and TikTok from your own PC, so each destination uses your upload bandwidth. Scenes can be imported from OBS Studio. Closed source, freemium: the free plan needs no account and streams to two platforms at once up to 1080p, with a three-second end card and no watermark.
 
+## myPresenter
+
+[myPresenter](https://github.com/blackshrub/myPresenter) is free, open-source (GPL-3.0) presentation software for Windows and macOS, made for streaming church services. It sends song lyrics, Bible verses and lower thirds to OBS Studio or vMix over NDI with a transparent background, while the room and the stage get their own screens. Speakers move their own slides from a phone. [The OBS and vMix setup](https://mypresenter.gkbj.org/guide/lyrics-in-obs-and-vmix/).
+
+## CTD Live Studio
+
+[CTD Live Studio](https://cinetech.digital/live-studio/) is a multiview and control app for OBS Studio on macOS 13+ and Windows 10+. See preview, program and your scenes in one window, stage a scene and TAKE it to program, ride the audio levels, and run macros or timed scene playlists. Scenes and macros can be bound to hotkeys, MIDI or a game controller, and it runs full screen on a ROG Ally. It uses the WebSocket server built into OBS 28 and later, so there is no plugin to install, and it can run next to OBS or on another computer on the same network. The multiview tiles are fast-refreshing stills, not full-motion video. US$9.99 once, no subscription, no account. Closed source.
+
 
 # Mobile Apps
 
@@ -538,6 +550,10 @@ is a lot more lightweigth than the official app and the features are almost the 
 
 [Ultimate Streamer](https://ultimate-streamer.com/) is an iPhone app for producing sports broadcasts. Record games locally or stream to YouTube or a custom RTMP destination with sport-specific scoreboards and game clocks. Replay key plays live, queue clips into playlists, add custom transitions and replay bumpers. Show team logos and play sponsor videos during the broadcast. A second volunteer can update the score and clock remotely from another device while the camera operator follows the action.
 
+## CTD Live Mobile
+
+[CTD Live Mobile](https://cinetech.digital/live-mobile/) is an OBS remote for iPhone and iPad (iOS or iPadOS 26 and later). Tap a scene to put it in preview, press TAKE to send it to program, or hold a scene to cut to it for as long as you hold. It also starts and stops the stream and the recording, and works with MFi, Xbox and PlayStation controllers. To connect, scan the QR code in the WebSocket settings of OBS 28 or later on the same network. US$1.99 once, no subscription, no account. Closed source.
+
 
 # Web Based Tools
 
@@ -554,12 +570,12 @@ is a lot more lightweigth than the official app and the features are almost the 
 
 [Streamable](https://streamable.run/?utm_source=github&utm_medium=awesome-list&utm_campaign=juancarlospaco-awesome-streaming-tools) is cloud-hosted OBS that you control from a browser. Send your phone or backpack feed to it, switch scenes remotely, and keep the stream up through signal drops with stream drop protection. It streams to Twitch, Kick and other RTMP destinations. Paid plans from $39/mo.
 
-## YAMS Studio
+## YAMS Server
 
-[YAMS Studio](https://yams.zhuwenq.cc/en/#studio) is a browser console for checking a stream before going live.
-Run [YAMS Server](https://github.com/Leonezz/media-server) locally, then set the custom server in OBS to `rtmp://127.0.0.1:1935/live` and the stream key to `demo`.
-Open `live/demo` in Studio to compare HTTP-FLV and fragmented MP4 playback side by side.
-If a player stalls, compare its bitrate and frame rate with the incoming feed on the same timeline.
+[YAMS Server](https://yams.zhuwenq.cc/en/#server) lets you test an OBS broadcast on your computer before going live.
+[Start the server](https://github.com/Leonezz/media-server#yams-server) with its sample configuration, then set the custom server in OBS to `rtmp://127.0.0.1:1935/live` and the stream key to `demo`.
+On the same computer, connect [Studio](https://yams.zhuwenq.cc/en/#studio), the server’s optional browser console, to `http://127.0.0.1:8000`.
+Open `live/demo` to compare HTTP-FLV and fragmented MP4 playback side by side and check each player’s bitrate and frame rate against the incoming feed.
 
 ## Olicast
 
@@ -1172,6 +1188,11 @@ The same team keeps an open [TikTok gift list](https://github.com/tiktool/tiktok
 
 [PNGTuber Software](https://pngtubersoftware.com/) is a free browser-based mic-reactive PNGTuber studio: upload 1 to 4 character PNGs for 4-state blinking and talking, switch expressions with `1`–`9` hotkeys, and tune 2.5D bounce or speaking glow locally via WebAudio with no webcam or sign-up.
 One link adds a transparent avatar to OBS as a Browser Source via BroadcastChannel (no green-screen chroma key), or records transparent 1080p60 VP9 WebM clips directly in Chromium browsers. Optional AI character and 2.5D rig generation uses paid credit packs from $6.99. (Disclosure: I built this tool.)
+
+## Relay Pro
+
+[Relay Pro](https://github.com/ItsLimitlezz/Relay-Pro) is a free, open source (AGPL-3.0) server that you run yourself. OBS sends it a landscape and a vertical feed, and it streams each one on to Twitch, YouTube, Kick, Facebook or your own RTMP server, without re-encoding by default. Every platform's chat lands in one list, and overlays are built in. Open beta with no tagged release yet, so you build it with Docker Compose. Instagram, TikTok and X are experimental and can break when those sites change.
+
 
 # Twitch Extensions
 

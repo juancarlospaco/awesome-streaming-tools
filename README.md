@@ -531,6 +531,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 [CTD Live Studio](https://cinetech.digital/live-studio/) is a multiview and control app for OBS Studio on macOS 13+ and Windows 10+. See preview, program and your scenes in one window, stage a scene and TAKE it to program, ride the audio levels, and run macros or timed scene playlists. Scenes and macros can be bound to hotkeys, MIDI or a game controller, and it runs full screen on a ROG Ally. It uses the WebSocket server built into OBS 28 and later, so there is no plugin to install, and it can run next to OBS or on another computer on the same network. The multiview tiles are fast-refreshing stills, not full-motion video. US$9.99 once, no subscription, no account. Closed source.
 
 
+## Stream Deck Mega Pack
+
+[Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack) is a set of Elgato Stream Deck plugins and icon packs for OBS Studio, vMix, Resolume and DaVinci Resolve on Windows and macOS. The [free versions](https://github.com/srdjankotarlic/stream-deck-mega-pack/releases/latest) give you 20 keys per plugin or icon pack: switch preview and program scenes, start streaming and recording, mute audio and save replays in OBS. The full pack is $6 once. Closed source, early access. (Disclosure: submitted by the developer.)
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

@@ -300,6 +300,10 @@ For Mac, Windows and Linux. Built with AI assistance (Claude Code).
 
 [Composi Chat](https://chromewebstore.google.com/detail/composi-chat/mbbcmagdpiccgebggnkhpiledgodffbh) is a free Chrome and [Firefox](https://addons.mozilla.org/firefox/addon/composi-chat/) extension that merges Twitch, Kick and TikTok live chat into one browser side panel, with 7TV, BTTV and FFZ emotes, first-timer tags and a combined viewer count. It is read-only and needs no account and no OBS setup.
 
+## Twitch Alternate Player
+
+[Twitch Alternate Player](https://github.com/Allrounder687/Twitch-Alternate-Player) is a free, MIT-licensed Chrome/Edge extension for Twitch viewers with a grid of up to four streams, keyboard audio focus, customizable chat with 7TV/BTTV/FFZ emotes, and per-channel settings. Install it manually from the [GitHub release](https://github.com/Allrounder687/Twitch-Alternate-Player/releases/latest).
+
 ## BetterTTV
 
 ![](betterttv.png)

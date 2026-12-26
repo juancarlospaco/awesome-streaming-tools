@@ -140,6 +140,10 @@ The clip overlay and the wheel work for any Twitch channel. The timer, chat over
 
 [Crypto Jar](https://github.com/kraiwen23/crypto-jar) is a free, open-source (MIT) crypto donation page and OBS goal widget with no account and no custody. Enter a title, a goal and your USDT (TRC20 / TON), TON or Bitcoin addresses to get a shareable jar page (progress bar, QR codes, latest donations) and a Browser Source goal bar (600×160) that shows an alert on each new donation. Totals are read from public block explorers, all jar data lives in the URL, and donations go wallet-to-wallet with no platform fee. [Web app](https://kripto-banka.pages.dev/en/) in English, Ukrainian and Russian.
 
+## Nano Stream Tip
+
+[Nano Stream Tip](https://github.com/jnki/nano-stream-tip) is a small self-hosted Node.js server that lets viewers tip a Twitch or YouTube streamer in Nano (XNO), a feeless cryptocurrency. The tip page creates an invoice through [NanoPay.me](https://nanopay.me), and once the payment's webhook arrives the server triggers a [Streamer.bot](https://streamer.bot) action that shows the alert (name, amount in XNO and USD, message) on stream. Tips go to the streamer's own Nano address set in the `.env` file.
+
 ## Oxygen Donuts
 
 [Oxygen Donuts](https://oxygendonuts.com/en) is a hosted donation page with a full set of OBS Browser Sources for Twitch, Kick and YouTube streamers: alerts, text-to-speech, meme donations and a donation goal, plus a `!donate` chat bot for Twitch and Kick, with nothing to host yourself. Viewers pay in crypto: USDT, USDC, BNB or ETH on BNB Chain and Base, USDT on TRON, or USDT and TON through @CryptoBot in Telegram. They need no wallet of their own and can pay by QR from an exchange app; there is no card payment. On BNB Chain and Base the money goes to the streamer's own wallet in the same transaction through a public smart contract.
@@ -154,6 +158,11 @@ Its chat, featured message, viewer counter and alert widgets are OBS Browser Sou
 
 [ControllerOverlay](https://controlleroverlay.com) shows your PS5, PS4 or Xbox controller on stream: every button, trigger and stick lights up as you press it. It is one Browser Source link at 800x600 with a transparent background, and the link stays the same when you change the design.
 The stock pads are free with an account and show the site's name under the pad; a one-time $14.99 removes it and adds 39 skins. It also has a free [gamepad tester](https://controlleroverlay.com/gamepad-tester) (buttons, stick drift, vibration) that needs no account.
+
+## Padcraft
+
+[Padcraft](https://padcraft.shop) shows your PS5, PS4 or Xbox controller on stream as an OBS Browser Source with a transparent background, and follows every button, trigger and stick.
+Three realistic controllers are free with an account. A browser editor lets you change the shell and button colors, add text and place your own images; designs are paid once per overlay link, from $9.99. The [gamepad tester](https://padcraft.shop/gamepad-tester) is free.
 
 ## Neon Stream Overlay
 
@@ -506,6 +515,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [PrompterDeck](https://srdjankotarlic.github.io/prompterdeck/) is a desktop teleprompter for Windows and Mac. In PrompterDeck Free, paste one script, adjust text size and scrolling speed, and pause or resume without a time limit. PrompterDeck Pro ($19.95 once) adds voice following, PowerPoint speaker notes, a mirrored display for teleprompter glass, an OBS dock and phone control. Voice following runs locally after the initial model download and works best on Apple silicon or a recent graphics card. The [source code](https://github.com/srdjankotarlic/prompterdeck) is MIT-licensed. (Disclosure: submitted by the developer.)
 
+## Kyuva
+
+[Kyuva](https://kikuai.dev/apps/kyuva/) is a free, [open-source](https://github.com/kiku-jw/kyuva) teleprompter for macOS 13 or later. For a one-minute stream intro, put the script beside the webcam and set the target time to 60 seconds. A centered cue marks the line to read, and you can dim stage directions in brackets. The prompt is a normal Mac window, so check the capture preview before going live. (Submitted by the Kyuva team.)
+
 ## Sekans
 
 [Sekans](https://sekansmedia.com) is a Windows video editor for turning long stream recordings into finished videos. Drop in a 2-4 hour VOD and it cuts the dead air and silent parts automatically, generates captions, suggests a title, description and chapters, and keeps every cut editable on a normal multi-track timeline. A gaming preset protects quiet but active moments, and it can pick up OBS recordings as soon as you stop recording. The free version exports without a watermark; some extra tools are paid.
@@ -518,6 +531,18 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [Octocast Studio](https://octocaststudio.com/) is a streaming and recording app for Windows 10/11. It can put a PS5 on stream without a capture card (over your home network, with a spare Twitch account and one setting changed on the console), captures PC games, screens and cameras, and sends to Twitch, YouTube, Kick and TikTok from your own PC, so each destination uses your upload bandwidth. Scenes can be imported from OBS Studio. Closed source, freemium: the free plan needs no account and streams to two platforms at once up to 1080p, with a three-second end card and no watermark.
 
+## myPresenter
+
+[myPresenter](https://github.com/blackshrub/myPresenter) is free, open-source (GPL-3.0) presentation software for Windows and macOS, made for streaming church services. It sends song lyrics, Bible verses and lower thirds to OBS Studio or vMix over NDI with a transparent background, while the room and the stage get their own screens. Speakers move their own slides from a phone. [The OBS and vMix setup](https://mypresenter.gkbj.org/guide/lyrics-in-obs-and-vmix/).
+
+## CTD Live Studio
+
+[CTD Live Studio](https://cinetech.digital/live-studio/) is a multiview and control app for OBS Studio on macOS 13+ and Windows 10+. See preview, program and your scenes in one window, stage a scene and TAKE it to program, ride the audio levels, and run macros or timed scene playlists. Scenes and macros can be bound to hotkeys, MIDI or a game controller, and it runs full screen on a ROG Ally. It uses the WebSocket server built into OBS 28 and later, so there is no plugin to install, and it can run next to OBS or on another computer on the same network. The multiview tiles are fast-refreshing stills, not full-motion video. US$9.99 once, no subscription, no account. Closed source.
+
+
+## Stream Deck Mega Pack
+
+[Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack) is a set of Elgato Stream Deck plugins and icon packs for OBS Studio, vMix, Resolume and DaVinci Resolve on Windows and macOS. The [free versions](https://github.com/srdjankotarlic/stream-deck-mega-pack/releases/latest) give you 20 keys per plugin or icon pack: switch preview and program scenes, start streaming and recording, mute audio and save replays in OBS. The full pack is $6 once. Closed source, early access. (Disclosure: submitted by the developer.)
 
 # Mobile Apps
 
@@ -537,6 +562,10 @@ is a lot more lightweigth than the official app and the features are almost the 
 ## Ultimate Streamer
 
 [Ultimate Streamer](https://ultimate-streamer.com/) is an iPhone app for producing sports broadcasts. Record games locally or stream to YouTube or a custom RTMP destination with sport-specific scoreboards and game clocks. Replay key plays live, queue clips into playlists, add custom transitions and replay bumpers. Show team logos and play sponsor videos during the broadcast. A second volunteer can update the score and clock remotely from another device while the camera operator follows the action.
+
+## CTD Live Mobile
+
+[CTD Live Mobile](https://cinetech.digital/live-mobile/) is an OBS remote for iPhone and iPad (iOS or iPadOS 26 and later). Tap a scene to put it in preview, press TAKE to send it to program, or hold a scene to cut to it for as long as you hold. It also starts and stops the stream and the recording, and works with MFi, Xbox and PlayStation controllers. To connect, scan the QR code in the WebSocket settings of OBS 28 or later on the same network. US$1.99 once, no subscription, no account. Closed source.
 
 
 # Web Based Tools
@@ -561,11 +590,12 @@ is a lot more lightweigth than the official app and the features are almost the 
 For live OBS Studio audio chains, Chroma Audio also offers permanently free 64-bit Windows VST2 plugins ([ChromaWidener and ChromaTransientShaper](https://haidood.github.io/chroma-release/free-vst-plugins/)) that load directly inside OBS Studio's built-in VST 2.x audio filter, alongside a paid studio plugin suite with 14-day trials (including ChromaVoice with a 5ms live vocal mode). (Disclosure: maintained by @haidood.)
 
 ## YAMS Studio
+## YAMS Server
 
-[YAMS Studio](https://yams.zhuwenq.cc/en/#studio) is a browser console for checking a stream before going live.
-Run [YAMS Server](https://github.com/Leonezz/media-server) locally, then set the custom server in OBS to `rtmp://127.0.0.1:1935/live` and the stream key to `demo`.
-Open `live/demo` in Studio to compare HTTP-FLV and fragmented MP4 playback side by side.
-If a player stalls, compare its bitrate and frame rate with the incoming feed on the same timeline.
+[YAMS Server](https://yams.zhuwenq.cc/en/#server) lets you test an OBS broadcast on your computer before going live.
+[Start the server](https://github.com/Leonezz/media-server#yams-server) with its sample configuration, then set the custom server in OBS to `rtmp://127.0.0.1:1935/live` and the stream key to `demo`.
+On the same computer, connect [Studio](https://yams.zhuwenq.cc/en/#studio), the server’s optional browser console, to `http://127.0.0.1:8000`.
+Open `live/demo` to compare HTTP-FLV and fragmented MP4 playback side by side and check each player’s bitrate and frame rate against the incoming feed.
 
 ## Olicast
 
@@ -762,6 +792,13 @@ it is like an alternative to Patreon and similar services,
 when you stream on a fixed constant schedule eventually people will start asking for a way to Donate to you,
 this is the only service we can find that do not take a big chunk of your donation,
 with this service 100% of the money goes to you, as far as we know it works internationally.
+
+## Prosper Social
+
+[Prosper Social](https://prosper-social.com) is a web platform for creators where viewers send a tip and a message from a link or a QR code, without creating an account.
+Add one URL as a Browser Source in OBS Studio, Streamlabs or Twitch Studio (1280 x 720, transparent background) and each tip plays an on-screen alert, with a banner that shows your tip link.
+The same account also publishes articles, newsletters and podcasts, with paid subscriptions.
+Free to use, with an 8% commission on creator revenue plus payment processing fees. Closed source, interface in French, alerts show the Prosper Social logo.
 
 ## OpenSelery
 
@@ -960,6 +997,13 @@ Free, no sign-up, no ads, runs in the browser and nothing is recorded or uploade
 
 [EmoteSize](https://emotesize.com/twitch-emote-resizer) is a free browser tool that resizes images and GIFs to Twitch, Discord, Kick and Slack emote sizes.
 Files are processed on your device and never uploaded, and each size guide cites the official help page with the date it was read.
+
+## Image Format Converter
+
+[Image Format Converter](https://image-format-converter.com/webp-to-png/) turns a WebP image into a PNG with its transparency kept, or a PNG into WebP or JPEG.
+It helps when an emote, badge or overlay graphic arrives as WebP and the upload form asks for a PNG.
+The image is converted in the browser and is not uploaded. It takes one still image at a time, up to 20 MB, and refuses animated WebP. Free, no account and no watermark.
+
 
 ## Animated Emote Maker
 
@@ -1169,9 +1213,24 @@ The same team keeps an open [TikTok gift list](https://github.com/tiktool/tiktok
 
 [Caught](https://caught.studio) clips Twitch, Kick and YouTube streams while they are live, for clippers and streamers. You add a channel once; when it goes live Caught watches chat, and when chat spikes an AI editor judges the moment, cuts it to a vertical 9:16 clip with captions and a hook, and sends it to your phone, about 80 seconds later on median. Each moment is cut five ways so two clippers on the same streamer don't post the same video, and it shows which streamers run paid clipping campaigns. Free plan: one clip every day with no watermark and no card; paid plans from $9.99 a month. (Disclosure: I made Caught.)
 
+## surstreaming
+
+[surstreaming](https://surstreaming.live) reads your TikTok LIVE, Twitch and Kick chat aloud in your browser, with nothing to install. Speech is generated on your own device in 31 languages, and each viewer can have their own voice. It also has overlays and widgets for OBS and TikTok LIVE Studio. Free for 3 hours a week, then €1.99 a month. (Disclosure: submitted by the maker.)
+
 ## aiclip
 
 [aiclip](https://clippingaifree.com/) turns long Twitch VODs, podcasts, and YouTube streams into 9:16 Shorts, Reels, and TikTok clips locally in the browser. Zero video uploads, no login, no ads, and no watermarks. Features local audio-peak and scene-cut markers, drag-to-reframe canvas, hook caption overlays, and copy-ready FFmpeg batch commands for multi-hour streams.
+
+
+## PNGTuber Software
+
+[PNGTuber Software](https://pngtubersoftware.com/) is a free browser-based mic-reactive PNGTuber studio: upload 1 to 4 character PNGs for 4-state blinking and talking, switch expressions with `1`–`9` hotkeys, and tune 2.5D bounce or speaking glow locally via WebAudio with no webcam or sign-up.
+One link adds a transparent avatar to OBS as a Browser Source via BroadcastChannel (no green-screen chroma key), or records transparent 1080p60 VP9 WebM clips directly in Chromium browsers. Optional AI character and 2.5D rig generation uses paid credit packs from $6.99. (Disclosure: I built this tool.)
+
+## Relay Pro
+
+[Relay Pro](https://github.com/ItsLimitlezz/Relay-Pro) is a free, open source (AGPL-3.0) server that you run yourself. OBS sends it a landscape and a vertical feed, and it streams each one on to Twitch, YouTube, Kick, Facebook or your own RTMP server, without re-encoding by default. Every platform's chat lands in one list, and overlays are built in. Open beta with no tagged release yet, so you build it with Docker Compose. Instagram, TikTok and X are experimental and can break when those sites change.
+
 
 # Twitch Extensions
 

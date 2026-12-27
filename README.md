@@ -231,6 +231,10 @@ Anything you need for a few dollars
 
 # Desktop Apps
 
+## StreamKit
+
+[StreamKit](https://github.com/saftman/streamkit) is a free, open-source (MIT) local dashboard and setup helper for OBS Studio and a MediaMTX relay. It generates a loopback MediaMTX configuration for RTMP/SRT ingest, checks OBS over obs-websocket 5, shows measured relay bitrate, and exports standalone BRB and offline HTML overlays for an OBS Browser Source. Standalone builds exist for Windows, Linux and macOS, but only the Windows loopback flow and overlay preview are verified so far; the current release is alpha (v0.3.0-alpha). No account, cloud service or telemetry; stream keys stay local and masked.
+
 ## vMix
 
 [vMix](https://www.vmix.com/) is live video production and streaming software for Windows with multi-camera mixing, titles, and recording.

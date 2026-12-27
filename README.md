@@ -1244,6 +1244,10 @@ One link adds a transparent avatar to OBS as a Browser Source via BroadcastChann
 [Relay Pro](https://github.com/ItsLimitlezz/Relay-Pro) is a free, open source (AGPL-3.0) server that you run yourself. OBS sends it a landscape and a vertical feed, and it streams each one on to Twitch, YouTube, Kick, Facebook or your own RTMP server, without re-encoding by default. Every platform's chat lands in one list, and overlays are built in. Open beta with no tagged release yet, so you build it with Docker Compose. Instagram, TikTok and X are experimental and can break when those sites change.
 
 
+## Free Online Teleprompter
+
+[Free Online Teleprompter](https://greenscreenapp.us/tools/online-teleprompter/) is a free teleprompter that runs in the browser. Paste a script, adjust the scrolling speed and font size, and read it in fullscreen, or turn on mirror mode if you read through teleprompter glass. No sign-up is needed, and the script stays in your browser. (Disclosure: submitted by the developer.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

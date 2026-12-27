@@ -1135,6 +1135,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [YToolkit](https://ytoolkit.app) is a free set of 114 browser tools for video, audio, image and YouTube creators: compress, trim, merge, resize and convert video, normalize audio and remove noise, generate auto captions with Whisper, and analyze channels and find keywords for YouTube. The media tools run locally with WebAssembly and WebCodecs, so files are not uploaded; no signup, no watermark.
 
+## HookReel
+
+[HookReel](https://hookreel.io/) is a 100% browser-local audio visualizer, synced lyric video maker, MP3-to-MP4 converter, and 9:16 Spotify Canvas studio built with Web Audio API, Canvas 2D, and MediaRecorder so audio files never leave your device. Includes 6 studio looks, 7 live 60fps FFT visualizers, 1-click Auto-Hook Finder (local loudness scan), and Tap-to-Sync bilingual lyrics with free LRC/SRT export. Unlimited 720p exports are free forever with no sign-up or card (small corner mark); optional one-time 1080p packs start at $7.99 ($19.99 for 5 songs, never expire).
+
 ## ClipReap
 
 [ClipReap](https://freeaiclipper.com/stream-clipper) is a browser-based AI stream clipper that turns Twitch VODs, YouTube live replays, and long videos into captioned 9:16 vertical shorts with full-frame layouts (Title Bar, Blur Fill, or Center Crop) so game HUDs, slides, and facecams stay uncropped. Free without sign-up for one video a day (up to 15 minutes; preview every clip and save one clip you pick in 720p with a moving ClipReap mark, kept 7 days); optional one-time packs start at $4.99 for 60 minutes (never expire, 1080p clean, kept 90 days) with no subscription required. Also includes a dedicated [Twitch clip maker](https://freeaiclipper.com/twitch-clip-maker) and MIT-licensed local FFmpeg 9:16 recipes in [ai-video-clipper-benchmark](https://github.com/xxrenzhe/ai-video-clipper-benchmark).

@@ -580,6 +580,10 @@ is a lot more lightweigth than the official app and the features are almost the 
 [CTD Live Mobile](https://cinetech.digital/live-mobile/) is an OBS remote for iPhone and iPad (iOS or iPadOS 26 and later). Tap a scene to put it in preview, press TAKE to send it to program, or hold a scene to cut to it for as long as you hold. It also starts and stops the stream and the recording, and works with MFi, Xbox and PlayStation controllers. To connect, scan the QR code in the WebSocket settings of OBS 28 or later on the same network. US$1.99 once, no subscription, no account. Closed source.
 
 
+## MicDrop
+
+[MicDrop](https://github.com/maskarauder/MicDrop) lets you use an Android phone or iPhone as a wireless microphone for OBS Studio on Windows 11. Pair over local Wi-Fi, then route the phone mic through a separately installed virtual audio cable. With VB-CABLE, choose **CABLE Input** in MicDrop and **CABLE Output** in an OBS **Audio Input Capture** source. Leave monitoring off for your first test recording to avoid echo. The [OBS setup guide](https://maskarauder.com/guides/phone-microphone-obs/) covers levels and sync. The desktop app and developer builds are free. The mobile store builds are one-time purchases. No ads or subscriptions.
+
 # Web Based Tools
 
 ## ClearFrame OBS Stinger Maker

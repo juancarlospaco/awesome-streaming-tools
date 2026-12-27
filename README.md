@@ -1260,6 +1260,10 @@ One link adds a transparent avatar to OBS as a Browser Source via BroadcastChann
 
 [Free Online Teleprompter](https://greenscreenapp.us/tools/online-teleprompter/) is a free teleprompter that runs in the browser. Paste a script, adjust the scrolling speed and font size, and read it in fullscreen, or turn on mirror mode if you read through teleprompter glass. No sign-up is needed, and the script stays in your browser. (Disclosure: submitted by the developer.)
 
+## Moltum
+
+[Moltum](https://moltum.io) is an AI video editor for long recordings. It turns Twitch, Kick and YouTube VODs, podcasts and vlogs into one story-driven YouTube video in chronological order, plus vertical Shorts with word-by-word captions, chapters and thumbnails. It only edits your own footage and does not generate video. Recordings are processed in the cloud. Paid, with a one-time free trial (720p, watermark, no card). (Disclosure: submitted by the founder.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

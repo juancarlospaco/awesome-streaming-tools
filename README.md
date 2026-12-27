@@ -578,6 +578,10 @@ is a lot more lightweigth than the official app and the features are almost the 
 
 # Web Based Tools
 
+## ClearFrame OBS Stinger Maker
+
+[OBS Stinger Maker](https://bgrm.video/en/obs-stinger-maker?utm_source=streaming_tools&utm_medium=community&utm_campaign=obs_cut_point) exports a silent, transparent 720p WebM in your browser. Choose a style, enter a title and set a color. In OBS, add the file under **Scene Transitions → Stinger** and set **Time** to **1000 ms** for these two-second clips. The frame covers the scene change at that point. Free, no login or watermark.
+
 ## TalkAStranger Streamer Companion
 
 [TalkAStranger Streamer Companion](https://github.com/umairkhan2582/talkastranger-streamer-extension) ([Direct Extension ZIP](https://talkastranger.com/talkastranger-streamer-extension-v1.0.2.zip)) is an open-source Manifest V3 Chrome, Edge, and Brave extension providing a docked Side Panel HUD for live broadcasters. It features real-time viewer counters, live chat feed, synthesized Web Audio gift alerts, a screen and tab broadcast studio, and instant launcher for TalkAStranger's 10-theme stream overlay suite.

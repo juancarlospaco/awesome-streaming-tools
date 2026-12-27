@@ -221,6 +221,10 @@ The streamer chooses what each teammate can edit. The free plan includes one ove
 
 [aq studio](https://aq.chat/) turns plain-English prompts or reference images into custom stream overlays, animated alerts and chat widgets. Add a scene to OBS, Streamlabs or Meld as a browser source. Design changes appear without replacing the link. The free plan includes 300 AI credits per month and two weeks of live use. After that, live use starts at $15/month.
 
+## Bonkstorm Lite
+
+[Bonkstorm Lite](https://iviani.itch.io/bonkstorm-lite) is a free Windows companion for OBS Studio that lets chat trigger animated props over an avatar or stream scene. Try the [free browser demo](https://iviani.itch.io/bonkstorm-web-demo) with simulated chat before connecting a live channel. An optional paid Pro edition is available. AI-assisted development. (Disclosure: submitted on behalf of the Bonkstorm creator.)
+
 # Fiver Twitch Store
 
 Anything you need for a few dollars

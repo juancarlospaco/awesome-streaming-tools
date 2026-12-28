@@ -586,6 +586,10 @@ is a lot more lightweigth than the official app and the features are almost the 
 
 # Web Based Tools
 
+## Seeli URL to Video
+
+[Seeli URL to Video](https://seeli.ai/url-to-video) turns any public channel, landing page URL, or 1–4 screenshots into a 1080×1920 (9:16) promo MP4 or 6-slide social carousel ZIP locally in your browser with built-in platform safe zones and brand-search closing cards. Free browser-local export with no login required. Also includes a 100% browser-local [3D Model to Video](https://seeli.ai/tools/3d-model-to-video) turntable MP4 converter for GLB/OBJ/STL assets (WebGL 2 + WebCodecs, zero upload, no watermark). (Disclosure: I work on Seeli.ai.)
+
 ## ClearFrame OBS Stinger Maker
 
 [OBS Stinger Maker](https://bgrm.video/en/obs-stinger-maker?utm_source=streaming_tools&utm_medium=community&utm_campaign=obs_cut_point) exports a silent, transparent 720p WebM in your browser. Choose a style, enter a title and set a color. In OBS, add the file under **Scene Transitions → Stinger** and set **Time** to **1000 ms** for these two-second clips. The frame covers the scene change at that point. Free, no login or watermark.

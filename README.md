@@ -584,6 +584,10 @@ is a lot more lightweigth than the official app and the features are almost the 
 
 [MicDrop](https://github.com/maskarauder/MicDrop) lets you use an Android phone or iPhone as a wireless microphone for OBS Studio on Windows 11. Pair over local Wi-Fi, then route the phone mic through a separately installed virtual audio cable. With VB-CABLE, choose **CABLE Input** in MicDrop and **CABLE Output** in an OBS **Audio Input Capture** source. Leave monitoring off for your first test recording to avoid echo. The [OBS setup guide](https://maskarauder.com/guides/phone-microphone-obs/) covers levels and sync. The desktop app and developer builds are free. The mobile store builds are one-time purchases. No ads or subscriptions.
 
+## GoboCam
+
+[GoboCam](https://gobocam.com) turns an Android phone into a webcam for OBS Studio on Windows and Linux (beta), over Wi-Fi or USB, with face light, background blur and window shadows on the wall computed on the phone. Free, Full HD, no watermark; closed source, video only. (Disclosure: I make this app.)
+
 # Web Based Tools
 
 ## ClearFrame OBS Stinger Maker

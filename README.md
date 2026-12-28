@@ -2053,4 +2053,8 @@ $juancarlospaco
 :star: [@ping-chen-liang325](https://github.com/ping-chen-liang325 '2026-12-16')	
 :star: [@bwcummings1](https://github.com/bwcummings1 '2026-12-26')	
 :star: [@doubleplusc](https://github.com/doubleplusc '2026-12-28')	
-:star: [@sametaor](https://github.com/sametaor '2026-12-28')	
+:star: [@sametaor](https://github.com/sametaor '2026-12-28')
+
+## VixWall NovaStar Port Calculator
+
+[VixWall NovaStar Port Calculator](https://vixwall.com/tools/novastar-port-calculator) is a free, no-login browser utility for live-event, broadcast, and streaming studio teams planning LED video walls. Calculate active NovaStar 1G RJ45 Ethernet ports (650k px/port at 8-bit 60 Hz, 320k at 10-bit HDR, half-capacity at 120 Hz, and 2x closed-loop hot backup), max cabinets per Cat6 run (<80 m copper or CVT10 fiber >80 m), controller tiers (VX400 to MX40 Pro), and export a horizontal S-chain wiring map as a client-side PDF.

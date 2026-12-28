@@ -556,6 +556,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack) is a set of Elgato Stream Deck plugins and icon packs for OBS Studio, vMix, Resolume and DaVinci Resolve on Windows and macOS. The [free versions](https://github.com/srdjankotarlic/stream-deck-mega-pack/releases/latest) give you 20 keys per plugin or icon pack: switch preview and program scenes, start streaming and recording, mute audio and save replays in OBS. The full pack is $6 once. Closed source, early access. (Disclosure: submitted by the developer.)
 
+## Kiri
+
+[Kiri](https://github.com/yuxino/Kiri) records a selected area of the screen as an MP4 or a silent GIF. On macOS and Windows, choose **Annotate** while recording to draw an arrow. Release the mouse to keep using the app underneath. The arrow fades after three seconds. On both platforms, you can also turn on **Keystrokes** for a single recording to show keyboard shortcuts. Avoid typing passwords while it’s on, as they can appear in the video.
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

@@ -1272,6 +1272,10 @@ One link adds a transparent avatar to OBS as a Browser Source via BroadcastChann
 
 [Moltum](https://moltum.io) is an AI video editor for long recordings. It turns Twitch, Kick and YouTube VODs, podcasts and vlogs into one story-driven YouTube video in chronological order, plus vertical Shorts with word-by-word captions, chapters and thumbnails. It only edits your own footage and does not generate video. Recordings are processed in the cloud. Paid, with a one-time free trial (720p, watermark, no card). (Disclosure: submitted by the founder.)
 
+## AiClipping
+
+[AiClipping](https://aiclipping.net/) turns a long video, such as a YouTube live replay, a podcast or a downloaded VOD file, into vertical 9:16 clips with word-by-word captions in the browser. It reads the transcript, picks moments that stand on their own and shows a score and the reason for each, follows the speaker when cropping, and lets you trim, fix captions and move the crop before downloading. Video files are processed on your own computer and not uploaded; YouTube links work, Twitch and Kick links do not yet. Free for 3 videos a month (the first hour of each) in 1080p with no watermark, with a free account to download; paid plans start at $9.90 a month. (Disclosure: submitted by the developer.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

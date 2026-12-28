@@ -1272,6 +1272,10 @@ One link adds a transparent avatar to OBS as a Browser Source via BroadcastChann
 
 [Moltum](https://moltum.io) is an AI video editor for long recordings. It turns Twitch, Kick and YouTube VODs, podcasts and vlogs into one story-driven YouTube video in chronological order, plus vertical Shorts with word-by-word captions, chapters and thumbnails. It only edits your own footage and does not generate video. Recordings are processed in the cloud. Paid, with a one-time free trial (720p, watermark, no card). (Disclosure: submitted by the founder.)
 
+## CueDocket
+
+[CueDocket](https://payhip.com/b/1d7DJ) compares the original and translated SRT or WebVTT tracks for a stream replay by time, not row number. A split can hide a missing subtitle even if the cue counts match. Check possible gaps and changed numbers, edit the returned text, then export a revised SRT or a time-coded review report. Runs offline as a local HTML file in Chrome or Edge on Windows. US$5 once per user. (Disclosure: submitted by FrameQuill Studio, the maker. AI assisted development and this submission.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

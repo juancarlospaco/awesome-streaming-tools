@@ -1272,6 +1272,10 @@ One link adds a transparent avatar to OBS as a Browser Source via BroadcastChann
 
 [Moltum](https://moltum.io) is an AI video editor for long recordings. It turns Twitch, Kick and YouTube VODs, podcasts and vlogs into one story-driven YouTube video in chronological order, plus vertical Shorts with word-by-word captions, chapters and thumbnails. It only edits your own footage and does not generate video. Recordings are processed in the cloud. Paid, with a one-time free trial (720p, watermark, no card). (Disclosure: submitted by the founder.)
 
+## frameyeet
+
+[frameyeet](https://frameyeet.com) is a free browser editor that scans a long gameplay or stream recording on your own computer and suggests vertical 9:16 shorts to review, edit and export. The video is not uploaded, there is no watermark and no signup. It works with a local file (MP4, MOV, WebM, MKV), not with a Twitch or YouTube link, so download the VOD first. Best in Chrome or Edge on a desktop. Closed source. (Disclosure: I make frameyeet.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

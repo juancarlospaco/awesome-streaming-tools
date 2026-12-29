@@ -556,6 +556,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack) is a set of Elgato Stream Deck plugins and icon packs for OBS Studio, vMix, Resolume and DaVinci Resolve on Windows and macOS. The [free versions](https://github.com/srdjankotarlic/stream-deck-mega-pack/releases/latest) give you 20 keys per plugin or icon pack: switch preview and program scenes, start streaming and recording, mute audio and save replays in OBS. The full pack is $6 once. Closed source, early access. (Disclosure: submitted by the developer.)
 
+## Voltura Air
+
+[Voltura Air](https://github.com/voltura/voltura-air) turns a phone into a webcam that Windows 11 apps can select as a camera. Install the optional Phone Webcam component on the PC, pair the phone in its browser and choose Enhanced Direct or Cloud relay. Preview the shot on the phone, tap Start and select Voltura Air Webcam in your streaming software. Free and open source. (Submitted by the developer.)
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

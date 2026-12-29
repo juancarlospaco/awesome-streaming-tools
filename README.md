@@ -556,6 +556,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack) is a set of Elgato Stream Deck plugins and icon packs for OBS Studio, vMix, Resolume and DaVinci Resolve on Windows and macOS. The [free versions](https://github.com/srdjankotarlic/stream-deck-mega-pack/releases/latest) give you 20 keys per plugin or icon pack: switch preview and program scenes, start streaming and recording, mute audio and save replays in OBS. The full pack is $6 once. Closed source, early access. (Disclosure: submitted by the developer.)
 
+## FastFaceSwap Desktop
+
+[FastFaceSwap Desktop](https://github.com/fastfaceswap/fastfaceswap-desktop) is a Windows 10/11 app that applies real-time AI face swap, anime restyle or virtual outfit try-on to your webcam and publishes the result as a 1080p virtual camera ("FastFaceSwap Camera") that you can pick in OBS Studio, Zoom, Discord, Google Meet or Microsoft Teams. The AI runs on remote cloud GPUs over WebRTC, so it works on laptops with integrated graphics and no NVIDIA card; it needs a stable internet connection. It also adds a lip-synced virtual microphone, split and picture-in-picture layouts, and local MP4 recording. A free 60-second trial is available in the browser at [fastfaceswap.live](https://fastfaceswap.live/). Only use faces you own or have permission to use. (Disclosure: submitted by the developer.)
+
 # Mobile Apps
 
 ## Mouse Jiggler for Mac

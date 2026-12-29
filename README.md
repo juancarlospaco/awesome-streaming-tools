@@ -586,6 +586,10 @@ is a lot more lightweigth than the official app and the features are almost the 
 
 # Web Based Tools
 
+## Pixel Fish Starting Soon Screen
+
+[Pixel Fish Starting Soon Screen](https://kibumcoding.itch.io/starting-soon-screen) is a free browser tool that makes a Starting Soon, BRB or ending screen with swimming pixel fish, saved as one file for an OBS Browser Source. The page also links our paid fish add-ons.
+
 ## ClearFrame OBS Stinger Maker
 
 [OBS Stinger Maker](https://bgrm.video/en/obs-stinger-maker?utm_source=streaming_tools&utm_medium=community&utm_campaign=obs_cut_point) exports a silent, transparent 720p WebM in your browser. Choose a style, enter a title and set a color. In OBS, add the file under **Scene Transitions → Stinger** and set **Time** to **1000 ms** for these two-second clips. The frame covers the scene change at that point. Free, no login or watermark.

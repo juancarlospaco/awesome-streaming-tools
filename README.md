@@ -1272,6 +1272,10 @@ One link adds a transparent avatar to OBS as a Browser Source via BroadcastChann
 
 [Moltum](https://moltum.io) is an AI video editor for long recordings. It turns Twitch, Kick and YouTube VODs, podcasts and vlogs into one story-driven YouTube video in chronological order, plus vertical Shorts with word-by-word captions, chapters and thumbnails. It only edits your own footage and does not generate video. Recordings are processed in the cloud. Paid, with a one-time free trial (720p, watermark, no card). (Disclosure: submitted by the founder.)
 
+## SubExtractor
+
+[SubExtractor](https://www.subextractor.com/) is a browser-based subtitle extraction and localization toolkit for video creators and stream VOD editors. Extract hardcoded (burned-in) subtitles via AI OCR with custom region cropping or transcribe speech across 40+ languages into synced SRT, VTT, ASS, TXT, or PDF (supports MP4, MKV, MOV, WebM, and audio up to 1 GB per file). Includes 17 free browser utilities — including Blu-ray PGS [SUP to SRT](https://www.subextractor.com/tools/sup-to-srt), DVD VobSub to SRT, bilingual subtitle translator, SRT cleaner, and shifter — plus a free trial for AI video extraction; optional non-expiring pay-as-you-go hour packs start at $6 for 10 hours ($0.34–$0.60/hr) or plans from $9/mo. Companion MIT-licensed OCR accuracy benchmark & PGS validator CLI: [hardsub-ocr-evaluation](https://github.com/lxtme/hardsub-ocr-evaluation). (Disclosure: submitted by a team contributor.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

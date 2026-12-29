@@ -1272,6 +1272,10 @@ One link adds a transparent avatar to OBS as a Browser Source via BroadcastChann
 
 [Moltum](https://moltum.io) is an AI video editor for long recordings. It turns Twitch, Kick and YouTube VODs, podcasts and vlogs into one story-driven YouTube video in chronological order, plus vertical Shorts with word-by-word captions, chapters and thumbnails. It only edits your own footage and does not generate video. Recordings are processed in the cloud. Paid, with a one-time free trial (720p, watermark, no card). (Disclosure: submitted by the founder.)
 
+## Voltura Lens
+
+[Voltura Lens](https://voltura.se/lens/) lets you use a phone as a second camera in OBS Studio. Add a Browser Source, pair the phone by QR code and preview the shot before sending it live. You can use two phones for separate angles, such as a face camera and an overhead view of your desk. Both can stream at 720p for free without a watermark. Higher resolutions are available with Pro after a seven-day trial. (Submitted by the developer.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

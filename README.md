@@ -45,6 +45,8 @@ Visually attractive eye candy and useful tools that you can show off on your str
 
 - [RemoveBackgroundFromVideo](https://removebackgroundfromvideo.org/change-video-background): Free online AI video background remover and replacer with alpha transparency, no green screen required.
 - [Lower Thirds Skills](https://github.com/iart-ai/lower-thirds-skills): Free, open-source (MIT) agent skill that has your AI coding agent design animated lower thirds and name cards from one sentence, exported with a real transparent background as WebM (VP9 alpha) for an OBS Media Source, or kept as an HTML Browser Source so you can change names without re-rendering.
+- [KinoMatte](https://kinomatte.com) - Browser-based 4K60 ProRes 4444 transparent motion overlay renderer with 180° motion blur, 48kHz Foley, and CapCut/OBS export modes (freemium).
+
 ![](streamelements.png)
 
 [Streamelements](https://streamelements.com) is a Free service that provides Overlays,

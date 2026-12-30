@@ -225,6 +225,10 @@ The streamer chooses what each teammate can edit. The free plan includes one ove
 
 [Bonkstorm Lite](https://iviani.itch.io/bonkstorm-lite) is a free Windows companion for OBS Studio that lets chat trigger animated props over an avatar or stream scene. Try the [free browser demo](https://iviani.itch.io/bonkstorm-web-demo) with simulated chat before connecting a live channel. An optional paid Pro edition is available. AI-assisted development. (Disclosure: submitted on behalf of the Bonkstorm creator.)
 
+## OnAirHero Scoreboards
+
+[OnAirHero Scoreboards](https://onairhero.com/tools) are free cricket, football and basketball scoreboards for OBS that run in the browser. Copy one link into OBS as a Browser source and keep the score from a private dock that viewers never see. No account is needed, and the scoreboards have no ads or watermark.
+
 # Fiver Twitch Store
 
 Anything you need for a few dollars

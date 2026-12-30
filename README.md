@@ -1280,6 +1280,10 @@ One link adds a transparent avatar to OBS as a Browser Source via BroadcastChann
 
 [CueDocket](https://payhip.com/b/1d7DJ) compares the original and translated SRT or WebVTT tracks for a stream replay by time, not row number. A split can hide a missing subtitle even if the cue counts match. Check possible gaps and changed numbers, edit the returned text, then export a revised SRT or a time-coded review report. Runs offline as a local HTML file in Chrome or Edge on Windows. US$5 once per user. (Disclosure: submitted by FrameQuill Studio, the maker. AI assisted development and this submission.)
 
+## MintMe
+
+[MintMe](https://www.mintme.com/) is a website where a streamer can make a crypto token for the channel without code and without a wallet, then give it to viewers with giveaway links and airdrops. Each token has its own page with posts and a market. The launch on the MintMe blockchain is free, by letting the browser mine for about 10 minutes; a launch on nine other networks, such as Solana or Base, costs 49 USD plus 0.01 of the network's coin. [Step by step guide](https://www.mintme.com/kb/How-to-create-Token). (Disclosure: submitted by the MintMe team.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

@@ -1280,6 +1280,11 @@ One link adds a transparent avatar to OBS as a Browser Source via BroadcastChann
 
 [CueDocket](https://payhip.com/b/1d7DJ) compares the original and translated SRT or WebVTT tracks for a stream replay by time, not row number. A split can hide a missing subtitle even if the cue counts match. Check possible gaps and changed numbers, edit the returned text, then export a revised SRT or a time-coded review report. Runs offline as a local HTML file in Chrome or Edge on Windows. US$5 once per user. (Disclosure: submitted by FrameQuill Studio, the maker. AI assisted development and this submission.)
 
+## Kick Clip Downloader
+
+[Kick Clip Downloader](https://scrapingrabbit.com/free-tools/kick-clip-downloader) saves a public Kick clip as an MP4 from its link. The browser fetches the clip from Kick and joins its pieces, so the video does not pass through a server, and the file has the picture and sound Kick stores, without a watermark. It also shows the clip's title, channel, views and length. Free, no sign-up. Clips only, not full broadcasts, and long clips need a device with enough memory. (Disclosure: submitted by the maker.)
+
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

@@ -501,12 +501,12 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 ## Kyron Studio
 
-[Kyron Studio](https://srdjankotarlic.github.io/protimer/kyron-studio/) is a desktop app that turns text into scrolling news tickers and transparent lower thirds, rendered as looping video files. Pick one of 15 editable designs, add logos or artwork, and export WebM VP9 or MOV (PNG or ProRes 4444) with alpha, or MP4, from 720p to 4K at up to 60 fps. Use the file as a looping Media Source in OBS. Works offline, Windows 10/11 and Apple Silicon Mac. Application code is [open source](https://github.com/srdjankotarlic/kyron-studio) (MIT); official installers cost $4 once.
+[Kyron Studio](https://srdjankotarlic.github.io/protimer/kyron-studio/) is a desktop app that turns text into scrolling news tickers and transparent lower thirds, rendered as looping video files. Pick one of 15 editable designs, add logos or artwork, and export WebM VP9 or MOV (PNG or ProRes 4444) with alpha, or MP4, from 720p to 4K at up to 60 fps. Use the file as a looping Media Source in OBS. Works offline, Windows 10/11 and Apple Silicon Mac. Application code is [open source](https://github.com/srdjankotarlic/kyron-studio) (MIT). The regular price for the official installers is $5 once.
 
 
 ## ProTimer
 
-[ProTimer](https://srdjankotarlic.github.io/protimer/) is a stage timer for live events and streams. Run up to three independent countdown, stopwatch or clock timers and send each to its own screen: a confidence monitor, the venue screen or an OBS source. Add or remove minutes while a timer is running, run a rundown with auto-advance, key it over video with a luma or chroma background, and control it from a Stream Deck XL with the included plugin. Windows 10/11 and Apple Silicon Mac. [Open source](https://github.com/srdjankotarlic/protimer) (MIT); official installers cost $1 once.
+[ProTimer](https://srdjankotarlic.github.io/protimer/) is a stage timer for live events and streams. Run up to three independent countdown, stopwatch or clock timers and send each to its own screen: a confidence monitor, the venue screen or an OBS source. Add or remove minutes while a timer is running, run a rundown with auto-advance, key it over video with a luma or chroma background, and control it from a Stream Deck XL with the included plugin. Windows 10/11 and Apple Silicon Mac. [Open source](https://github.com/srdjankotarlic/protimer) (MIT). The standalone app and its official installers are free.
 
 
 ## Fader
@@ -519,13 +519,13 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 ## StageDeck
 
-[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is an [open-source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. StageDeck Free supports up to 3 presentations per event. StageDeck Pro supports up to 32 for a one-time payment of $19.95. Give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO to show the selected presentation. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
+[StageDeck](https://srdjankotarlic.github.io/stagedeck/) is an [open-source](https://github.com/srdjankotarlic/stagedeck) (MIT) desktop app for Windows and Mac that plays PowerPoint and PDF presentations at live events and on stream. The 30-day trial lets you load one PowerPoint or PDF file at a time. StageDeck Pro costs $10 once and supports up to 32 presentations per event. Give each screen a role (audience slides, PowerPoint Presenter View for the speaker, or controls only), then press GO to show the selected presentation. PDFs play without Office, and an optional Elgato Stream Deck XL profile starts and closes each deck with one key.
 
 [![](https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/stagedeck-hero.png)](https://srdjankotarlic.github.io/stagedeck/)
 
 ## PrompterDeck
 
-[PrompterDeck](https://srdjankotarlic.github.io/prompterdeck/) is a desktop teleprompter for Windows and Mac. In PrompterDeck Free, paste one script, adjust text size and scrolling speed, and pause or resume without a time limit. PrompterDeck Pro ($19.95 once) adds voice following, PowerPoint speaker notes, a mirrored display for teleprompter glass, an OBS dock and phone control. Voice following runs locally after the initial model download and works best on Apple silicon or a recent graphics card. The [source code](https://github.com/srdjankotarlic/prompterdeck) is MIT-licensed. (Disclosure: submitted by the developer.)
+[PrompterDeck](https://srdjankotarlic.github.io/prompterdeck/) is a desktop teleprompter for Windows and Mac. The 30-day trial lets you paste one script of up to 250 words on one screen, adjust text size and scrolling speed, and pause or resume. PrompterDeck Pro ($10 once) adds voice following, PowerPoint speaker notes, a mirrored display for teleprompter glass, an OBS dock and phone control. Voice following runs locally after the initial model download and works best on Apple silicon or a recent graphics card. The [source code](https://github.com/srdjankotarlic/prompterdeck) is MIT-licensed. (Disclosure: submitted by the developer.)
 
 ## Kyuva
 

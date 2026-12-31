@@ -1280,6 +1280,11 @@ One link adds a transparent avatar to OBS as a Browser Source via BroadcastChann
 
 [CueDocket](https://payhip.com/b/1d7DJ) compares the original and translated SRT or WebVTT tracks for a stream replay by time, not row number. A split can hide a missing subtitle even if the cue counts match. Check possible gaps and changed numbers, edit the returned text, then export a revised SRT or a time-coded review report. Runs offline as a local HTML file in Chrome or Edge on Windows. US$5 once per user. (Disclosure: submitted by FrameQuill Studio, the maker. AI assisted development and this submission.)
 
+## PlayNHost 24/7 Live Stream
+
+[PlayNHost 24/7 Live Stream](https://playnhost.com/24-7-live-stream-hosting/) plays your own videos, or your music over a picture, in a loop on YouTube, Twitch, Kick, Facebook or any platform that gives you a server address and a stream key, up to three at once, with your computer off. Play files by name, in your own order or shuffled. If the connection to a platform drops, the stream connects again by itself.
+Paid service: 720p from US$4.99 a month, 1080p from US$6.99 a month, no free trial. (Disclosure: submitted by PlayNHost, the maker. AI assisted submission.)
+
 # Twitch Extensions
 
 Few Twitch extensions for tech streams, random order, as example, theres always more on the Twitch catalog.

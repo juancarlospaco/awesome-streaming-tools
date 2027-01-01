@@ -705,6 +705,11 @@ Picks use crypto-secure random, not Math.random, with a public 100,000-spin fair
 [Custom Spinner Wheel](https://customspinnerwheel.com) is a free spinner wheel for picking random names, splitting viewers into teams and drawing giveaway winners live on stream — add your entries, spin, and let the wheel decide. It also includes an Instagram comment picker and a truth-or-dare wheel.
 No signup, no account, nothing to install — it runs entirely in the browser, and it is also available in Spanish, French and Portuguese.
 
+## Random Wheel Spinner
+
+[Random Wheel Spinner](https://randomwheelspinner.org/) is a free browser-based spinning wheel for picking names, numbers or other choices, including giveaway winners during a live stream. Users enter up to 1,000 entries, and the wheel can be enlarged to fill the screen for capture in OBS.
+No account is required. Previous results are kept in a history that can be copied or downloaded as CSV.
+
 ## Emote Studio — Free Twitch Emotes & Resizer
 
 [Emote Studio](https://twitchemotemaker.app/free-twitch-emotes) offers 42 free original Twitch emotes (30 static PNGs and 12 animated GIFs) with a live 28 px light/dark chat preview and one-click ZIP downloads pre-sized to 28, 56, and 112 px — no sign-up required. It also includes a free browser-based [Twitch Emote Resizer](https://twitchemotemaker.app/twitch-emote-resizer) and size checker; optional paid credit packs unlock AI-generated custom emotes. (Disclosure: I built this tool.)

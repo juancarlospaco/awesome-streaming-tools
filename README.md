@@ -1171,6 +1171,10 @@ All resizing and frame-by-frame GIF re-encoding run locally in your browser with
 
 [X Downloader](https://xdownloader.site/) saves public X (Twitter) videos and eligible X broadcast clips as HD MP4 files in your browser, with batch downloading for up to 10 links at once, post screenshots, and local 192 kbps MP3 audio extraction via `ffmpeg.wasm` (no file upload). Useful for pulling public social clips into OBS media sources, stream reaction segments, or cross-platform edits; it also supports YouTube videos and Shorts (up to 1080p), TikTok without watermarks, Instagram and Facebook Reels, and Threads. Free, no sign-up, ads or watermarks. (Disclosure: submitted by the X Downloader maintainer.)
 
+## ExactGIF
+
+[ExactGIF](https://exactgif.com/) converts a short highlight from a recording into an animated GIF for a size-limited chat attachment. Trim to the reaction, set the file size cap, and lock the frame rate to preserve the timing. The browser adjusts the remaining settings or reports a conflict. Free, with no account, media upload, ads or watermark. (Disclosure: submitted on behalf of the maker.)
+
 ## Offline GIF Editor
 
 [Offline GIF Editor](https://offlinegifeditor.com/) is a 100% client-side browser GIF and clip studio for streamers and community managers: capture screen or video to GIF, compress animated emotes to exact Discord 256 KB and Slack 128 KiB budgets using `gifsicle-wasm`, remove backgrounds, add keyframed blur or kinetic captions, and export WebP, APNG, sprite sheets, or WebCodecs MP4. Free, zero uploads, zero sign-up, zero ads, and zero watermarks. (Disclosure: submitted by the Offline GIF Editor creator.)

@@ -225,6 +225,11 @@ The streamer chooses what each teammate can edit. The free plan includes one ove
 
 [Bonkstorm Lite](https://iviani.itch.io/bonkstorm-lite) is a free Windows companion for OBS Studio that lets chat trigger animated props over an avatar or stream scene. Try the [free browser demo](https://iviani.itch.io/bonkstorm-web-demo) with simulated chat before connecting a live channel. An optional paid Pro edition is available. AI-assisted development. (Disclosure: submitted on behalf of the Bonkstorm creator.)
 
+## Honk Goblin
+
+[Honk Goblin](https://honkgoblin.com) lets viewers play sounds, video clips and full screen effects with Twitch or Kick channel points, or have a message read out by a text to speech voice. It runs in one OBS Browser Source.
+Everything waits its turn, and if something can't play the viewer gets their points back. It's free, with no watermark and no adverts on your stream. (Disclosure: I make it.)
+
 # Fiver Twitch Store
 
 Anything you need for a few dollars
